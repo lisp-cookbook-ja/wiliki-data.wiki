@@ -1,1 +1,0 @@
-逆引きCommon Lisp
