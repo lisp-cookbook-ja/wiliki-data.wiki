@@ -1,7 +1,7 @@
 <!-- (ctime 1331810349 cuser nil mtime 1335996460 muser nil) -->
 [[早見表]]
 
-*** [reduce](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)と Scheme(srfi/R6RS)のfold系関数との比較
+*** [reduce](http://www.lispworks.com/reference/HyperSpec/Body/f_reduce.htm)と Scheme(srfi/R6RS)のfold系関数との比較
 
 ```cl
 ;;; (fold-left op 'z '(a b c d))
@@ -28,13 +28,13 @@
 ```
 
 **** その他の違い
-[reduce](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) は[sequence](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)全般で利用できる
+[reduce](http://www.lispworks.com/reference/HyperSpec/Body/f_reduce.htm) は[sequence](http://www.lispworks.com/reference/HyperSpec/Body/t_seq.htm)全般で利用できる
 
 ```cl
 (reduce (lambda (x y) (cons y x)) "abcd" :initial-value '#\z)
 ;=>  (#\d #\c #\b #\a . #\z)
 ```
-[reduce](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) は [sequence](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) を一つしか取れないが、schemeのfoldは複数取ることが可能
+[reduce](http://www.lispworks.com/reference/HyperSpec/Body/f_reduce.htm) は [sequence](http://www.lispworks.com/reference/HyperSpec/Body/t_seq.htm) を一つしか取れないが、schemeのfoldは複数取ることが可能
 
 ```cl
 (fold-right cons* '() '(1 2 3 4) '(a b c d))

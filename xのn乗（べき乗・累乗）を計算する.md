@@ -2,7 +2,7 @@
 [[数値]]
 
 # x の n 乗の計算
-[expt](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) 関数を使います。[exp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) 関数の関連関数で，''b^x = e^x log b'' という定義に基づいています。そのため整数乗だけではなく実数乗の計算も対応しています。なので n乗根も求められます。
+[expt](http://www.lispworks.com/reference/HyperSpec/Body/f_exp_e.htm) 関数を使います。[exp](http://www.lispworks.com/reference/HyperSpec/Body/f_exp_e.htm) 関数の関連関数で，''b^x = e^x log b'' という定義に基づいています。そのため整数乗だけではなく実数乗の計算も対応しています。なので n乗根も求められます。
 
 
 ```cl
@@ -13,7 +13,7 @@
 
 
 # 2 の n 乗の整数値
-求めたい値が 2のn乗の整数値であれば，[ash](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) 関数によるビットシフト計算が使用できます。
+求めたい値が 2のn乗の整数値であれば，[ash](http://www.lispworks.com/reference/HyperSpec/Body/f_ash.htm) 関数によるビットシフト計算が使用できます。
 
 
 ```cl
@@ -21,7 +21,7 @@
 ```
 
 # e の n 乗
-[exp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) 関数で e^n が計算可能です。
+[exp](http://www.lispworks.com/reference/HyperSpec/Body/f_exp_e.htm) 関数で e^n が計算可能です。
 
 
 ```cl

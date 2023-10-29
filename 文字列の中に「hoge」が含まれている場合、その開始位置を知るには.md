@@ -1,7 +1,7 @@
 <!-- (ctime 1227690765 cuser nil mtime 1313407762 muser nil) -->
 [[文字列]] [[cl-ppcre]] [[ライブラリ]]
 # 文字列の中に「hoge」が含まれている場合、その開始位置を知るには
-文字列はシーケンスですので、[search](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)が利用できます。
+文字列はシーケンスですので、[search](http://www.lispworks.com/reference/HyperSpec/Body/f_search.htm)が利用できます。
 
 ```cl
 (search seq-s seq)

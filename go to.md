@@ -5,7 +5,7 @@
 手続き型言語でいうところのgo to文も使えます。
 Lispらしくないとか構造化言語には不要であるとかいろいろあるでしょうが、用意はされているので使うかどうかはあなた次第です。
 
-制御を任意の場所に移すには、[tagbody](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) と [go](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) を使います。
+制御を任意の場所に移すには、[tagbody](http://www.lispworks.com/reference/HyperSpec/Body/s_tagbod.htm) と [go](http://www.lispworks.com/reference/HyperSpec/Body/s_go.htm) を使います。
 
 ```cl
 (defun foo ()

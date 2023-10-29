@@ -41,7 +41,7 @@ Form EXPRession ???
 SUBstitute LISt ???
 
 :MAPCAR:
-LISP 1.5でのmapは、現在のCommon Lispでいう[maplist](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)であり、その動作とcarを組合せるとmapcarになるので、これに由来 ???
+LISP 1.5でのmapは、現在のCommon Lispでいう[maplist](http://www.lispworks.com/reference/HyperSpec/Body/f_mapc_.htm)であり、その動作とcarを組合せるとmapcarになるので、これに由来 ???
 
 :MAPCON:
 MAP + nCONC ???

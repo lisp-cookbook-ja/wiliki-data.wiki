@@ -12,7 +12,7 @@ QUOTEとFUNCTIONについてもう少し踏み込んだ説明をすると、
 関数を取り出す動作がひと手間増えるため#'fooの方が若干速くなることもありますが、大抵の場合、(funcall 'foo)と、(funcall #'foo)に違いはないでしょう。
 
 # 挙動に違いがでる場合
-- [function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)でないとローカル関数は呼べない
+- [function](http://www.lispworks.com/reference/HyperSpec/Body/a_fn.htm)でないとローカル関数は呼べない
 
 
 ```cl
@@ -25,7 +25,7 @@ QUOTEとFUNCTIONについてもう少し踏み込んだ説明をすると、
   (funcall #'foo))
 ;=>  :HELLO
 ```
-ローカル関数は、[function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)でないと参照することはできず、クォートでは大域関数を呼ぶことしかできません
+ローカル関数は、[function](http://www.lispworks.com/reference/HyperSpec/Body/a_fn.htm)でないと参照することはできず、クォートでは大域関数を呼ぶことしかできません
 
 - 変数に保存した場合
 
@@ -80,7 +80,7 @@ QUOTEとFUNCTIONについてもう少し踏み込んだ説明をすると、
 ;=>  "2"
 ```
 
-- 関数をインライン化し、それを[function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)で呼んだ場合(処理系依存)
+- 関数をインライン化し、それを[function](http://www.lispworks.com/reference/HyperSpec/Body/a_fn.htm)で呼んだ場合(処理系依存)
 
 
 ```cl
@@ -112,7 +112,7 @@ QUOTEとFUNCTIONについてもう少し踏み込んだ説明をすると、
 ```
 ※インライン化は、処理系によりされる場合とされない場合がありますので、この動作は、処理系依存になります
 
-[function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)を利用して記述した場合、関数であることは確実ですので、コンパイル時にインライン展開されます。
+[function](http://www.lispworks.com/reference/HyperSpec/Body/a_fn.htm)を利用して記述した場合、関数であることは確実ですので、コンパイル時にインライン展開されます。
 
 このため、fnの再定義されても、test-functionが再度コンパイルされfnのインライン展開がされないと元の定義が埋め込まれたままになります。
 

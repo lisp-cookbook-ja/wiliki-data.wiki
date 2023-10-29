@@ -20,16 +20,16 @@ SchemeとCommon Lispではっきりと違うところは、それ程問題にな
 :3.141592と書いた場合single-floatになる:
 R5RS Schemeでは基本double-floatですが、CLでは、デフォルトでは、single-floatとして読み取られます。
 
-double-floatで読む込むには[*read-default-float-format*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)に、[double-float](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)を設定します。もしくは、3.141592d0と書き直します。
+double-floatで読む込むには[*read-default-float-format*](http://www.lispworks.com/reference/HyperSpec/Body/v_rd_def.htm)に、[double-float](http://www.lispworks.com/reference/HyperSpec/Body/t_short_.htm)を設定します。もしくは、3.141592d0と書き直します。
 :1.と書いた場合、1.0の略記ではない:
-CLは、10進表記の1ということになります。[*read-base*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)が10以外の時などに利用したり
+CLは、10進表記の1ということになります。[*read-base*](http://www.lispworks.com/reference/HyperSpec/Body/v_rd_bas.htm)が10以外の時などに利用したり
 10進であることを強調する場合に用いられます。
 
 :&rest引数が必ずしもコピーされない:
 Schemeでは、"""(define (foo . xs) ...)""" と定義して """(apply foo ys)""" と呼び出した場合、xsは常に新たにアロケートされたリスト(ysはコピーされる)であることが保証されています (R5RS 4.1.4)。CLでは"""(defun foo (&rest xs) ...)""" と定義して """(apply #'foo ys)"""と呼び出した場合に、処理系はysをそのまま(コピーせずに)xsに渡して良いことになっています (CLHS 3.4.1.3)。コピーする処理系もありますが、ポータブルなコードでは&rest引数を破壊する場合は自分でコピーしなければなりません。
 
-&rest引数を破壊するなんて普通しないと思うかもしれませんが、[delete-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)とか
-[sort](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)などをうっかり使ってしまう、ってことはあります(実話)。
+&rest引数を破壊するなんて普通しないと思うかもしれませんが、[delete-if](http://www.lispworks.com/reference/HyperSpec/Body/f_rm_rm.htm)とか
+[sort](http://www.lispworks.com/reference/HyperSpec/Body/f_sort_.htm)などをうっかり使ってしまう、ってことはあります(実話)。
 
 :doマクロは繰り返し変数を上書きする:
 Schemeではdoマクロは再帰に展開されるので、繰り返し変数は繰り返しの度に新たに作られます。繰り返しが進んでも、一度クロージャで取り込んだ値は変わりません。
@@ -57,7 +57,7 @@ Schemeでは、map系の名前は、要素に関数を適用して、新しい�
 
 mapから始まる名前で、返り値を利用しないことが慣習である(もしくは返り値が有用でない)関数には、
 
-[maphash](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [mapc](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [mapl](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+[maphash](http://www.lispworks.com/reference/HyperSpec/Body/f_maphas.htm), [mapc](http://www.lispworks.com/reference/HyperSpec/Body/f_mapc_.htm), [mapl](http://www.lispworks.com/reference/HyperSpec/Body/f_mapc_.htm)
 があります。
 
 :listpは、list?と動作が違う:

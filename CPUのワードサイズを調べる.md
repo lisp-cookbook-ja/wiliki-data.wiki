@@ -3,10 +3,10 @@
 
 # CPUのワードサイズを調べる
 
-CPUのワードサイズを調べる確実な方法はありませんが、 [machine-type](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) にて主にアーキテクチャの情報、 [machine-version](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) でプロセッサ等のバージョンの情報を得られますので、これからマシンのアーキテクチャを割り出し判断することも可能でしょう。
+CPUのワードサイズを調べる確実な方法はありませんが、 [machine-type](http://www.lispworks.com/reference/HyperSpec/Body/f_mach_t.htm) にて主にアーキテクチャの情報、 [machine-version](http://www.lispworks.com/reference/HyperSpec/Body/f_mach_v.htm) でプロセッサ等のバージョンの情報を得られますので、これからマシンのアーキテクチャを割り出し判断することも可能でしょう。
 また、多くの処理系では、アーキテクチャを*features*に格納していますので、これから判断する材料を得ることも可能でしょう。
 
-[machine-version](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)で確認
+[machine-version](http://www.lispworks.com/reference/HyperSpec/Body/f_mach_v.htm)で確認
 
 ```cl
 (machine-version)
@@ -16,7 +16,7 @@ CPUのワードサイズを調べる確実な方法はありませんが、 [mac
 
 ;; AMD64アーキテクチャなので64bit
 ```
-[machine-type](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)で確認
+[machine-type](http://www.lispworks.com/reference/HyperSpec/Body/f_mach_t.htm)で確認
 
 ```cl
 (machine-type)

@@ -11,5 +11,5 @@
 - [https://web.archive.org/web/20200131225921/http://super.para.media.kyoto-u.ac.jp/~tasuku/format-func.html Common Lispのformat関数]
 - [https://gist.github.com/takeisa/3769042 Common Lisp format memo]
 - [http://www.gigamonkeys.com/book/a-few-format-recipes.html 18. A Few FORMAT Recipes]
-- [format](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)(Hyperspec)
+- [format](http://www.lispworks.com/reference/HyperSpec/Body/f_format.htm)(Hyperspec)
 

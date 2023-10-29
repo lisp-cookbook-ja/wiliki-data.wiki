@@ -60,7 +60,7 @@ NIL
   (5am:is (zerop (identity 0))))
 ```
 
-最初の引数はテストに付ける名前で、それ以降はテストの処理の本体です。また、[defun](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)などと同じで、処理の前にテストの説明を書くことができます。この説明はテストが失敗されたときに表示されます。
+最初の引数はテストに付ける名前で、それ以降はテストの処理の本体です。また、[defun](http://www.lispworks.com/reference/HyperSpec/Body/m_defun.htm)などと同じで、処理の前にテストの説明を書くことができます。この説明はテストが失敗されたときに表示されます。
 
 
 ```cl
