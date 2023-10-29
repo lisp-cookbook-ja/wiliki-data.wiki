@@ -1,0 +1,928 @@
+<!-- (ctime 1546471233 cuser nil mtime 1546512712 muser nil) -->
+ANSI Common Lisp標準で利用されるキーワードシンボル一覧です
+
+参考: [http://www.lispworks.com/documentation/HyperSpec/Front/X_Mast_9.htm Common Lisp HyperSpec]
+----
+
+- キーワードシンボル
+-- 文脈
+
+----
+
+- :abort
+-- [[$$hs close]]
+- :absolute
+-- Pathname Components
+- :accessor
+-- [[$$hs defclass]]
+-- [[$$hs define-condition]]
+- :adjustable
+-- [[$$hs make-array]]
+- :after
+-- [[$$hs defmethod]]
+- :allocation
+-- [[$$hs defclass]]
+-- [[$$hs define-condition]]
+- :allow-other-keys
+-- Lambda list
+- :ansi-cl
+-- [[$$hs *features*]]
+- :append
+-- [[$$hs open]]
+- :argument-precedence-order
+-- [[$$hs defgeneric]]
+-- [[$$hs ensure-generic-function]]
+- :arguments
+-- [[$$hs define-method-combination]]
+- :around
+-- [[$$hs define-method-combination]]
+-- [[$$hs defmethod]]
+- :array
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :back
+-- [[$$hs merge-pathnames]]
+- :base
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :before
+-- [[$$hs defmethod]]
+- :block
+-- [[$$hs pprint-indent]]
+- :capitalize
+-- [[$$hs *print-case*]]
+- :case
+-- [[$$hs make-pathname]]
+-- [[$$hs pathname-device]]
+-- [[$$hs pathname-directory]]
+-- [[$$hs pathname-host]]
+-- [[$$hs pathname-name]]
+-- [[$$hs pathname-type]]
+-- [[$$hs pathname-version]]
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- Pathname Components
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :class
+-- [[$$hs defclass]]
+-- [[$$hs define-condition]]
+- :cltl1
+-- [[$$hs *features*]]
+- :cltl2
+-- [[$$hs *features*]]
+- :common
+-- [[$$hs make-pathname]]
+-- [[$$hs pathname-device]]
+-- [[$$hs pathname-directory]]
+-- [[$$hs pathname-host]]
+-- [[$$hs pathname-name]]
+-- [[$$hs pathname-type]]
+-- [[$$hs pathname-version]]
+- :common-lisp
+-- [[$$hs *features*]]
+- :compile-toplevel
+-- [[$$hs eval-when]]
+- :conc-name
+-- [[$$hs defstruct]]
+- :constructor
+-- [[$$hs defstruct]]
+- :copier
+-- [[$$hs copy-structure]]
+-- [[$$hs defstruct]]
+- :count
+-- [[$$hs delete]]
+-- [[$$hs delete-if]]
+-- [[$$hs delete-if-not]]
+-- [[$$hs nsubstitute]]
+-- [[$$hs nsubstitute-if]]
+-- [[$$hs nsubstitute-if-not]]
+-- [[$$hs remove]]
+-- [[$$hs remove-if]]
+-- [[$$hs remove-if-not]]
+-- [[$$hs substitute]]
+-- [[$$hs substitute-if]]
+-- [[$$hs substitute-if-not]]
+- :create
+-- [[$$hs open]]
+- :current
+-- [[$$hs pprint-indent]]
+- :declare
+-- [[$$hs ensure-generic-function]]
+- :default
+-- [[$$hs broadcast-stream]]
+-- [[$$hs compile-file]]
+-- [[$$hs load]]
+-- [[$$hs open]]
+-- [[$$hs room]]
+- :default-initargs
+-- [[$$hs defclass]]
+-- [[$$hs define-condition]]
+- :defaults
+-- [[$$hs make-pathname]]
+- :description
+-- [[$$hs define-method-combination]]
+- :device
+-- [[$$hs make-pathname]]
+-- [[$$hs wild-pathname-p]]
+- :direction
+-- [[$$hs open]]
+- :directory
+-- [[$$hs make-pathname]]
+-- [[$$hs wild-pathname-p]]
+- :displaced-index-offset
+-- [[$$hs adjust-array]]
+-- [[$$hs array-displacement]]
+-- [[$$hs make-array]]
+- :displaced-to
+-- [[$$hs adjust-array]]
+-- [[$$hs array-displacement]]
+-- [[$$hs make-array]]
+- :documentation
+-- [[$$hs defclass]]
+-- [[$$hs defgeneric]]
+-- [[$$hs define-condition]]
+-- [[$$hs define-method-combination]]
+-- [[$$hs defpackage]]
+-- [[$$hs ensure-generic-function]]
+- :downcase
+-- [[$$hs *print-case*]]
+-- [[$$hs readtable-case]]
+- :draft-ansi-cl
+-- [[$$hs *features*]]
+- :draft-ansi-cl-2
+-- [[$$hs *features*]]
+- :element-type
+-- [[$$hs adjust-array]]
+-- [[$$hs make-array]]
+-- [[$$hs make-string]]
+-- [[$$hs make-string-output-stream]]
+-- [[$$hs open]]
+-- [[$$hs with-output-to-string]]
+- :end
+-- [[$$hs count]]
+-- [[$$hs count-if]]
+-- [[$$hs count-if-not]]
+-- [[$$hs delete]]
+-- [[$$hs delete-duplicates]]
+-- [[$$hs delete-if]]
+-- [[$$hs delete-if-not]]
+-- [[$$hs fill]]
+-- [[$$hs find]]
+-- [[$$hs find-if]]
+-- [[$$hs find-if-not]]
+-- [[$$hs nstring-capitalize]]
+-- [[$$hs nstring-downcase]]
+-- [[$$hs nstring-upcase]]
+-- [[$$hs nsubstitute]]
+-- [[$$hs nsubstitute-if]]
+-- [[$$hs nsubstitute-if-not]]
+-- [[$$hs parse-integer]]
+-- [[$$hs parse-namestring]]
+-- [[$$hs position]]
+-- [[$$hs position-if]]
+-- [[$$hs position-if-not]]
+-- [[$$hs read-from-string]]
+-- [[$$hs read-sequence]]
+-- [[$$hs reduce]]
+-- [[$$hs remove]]
+-- [[$$hs remove-duplicates]]
+-- [[$$hs remove-if]]
+-- [[$$hs remove-if-not]]
+-- [[$$hs string-capitalize]]
+-- [[$$hs string-downcase]]
+-- [[$$hs string-upcase]]
+-- [[$$hs substitute]]
+-- [[$$hs substitute-if]]
+-- [[$$hs substitute-if-not]]
+-- [[$$hs with-input-from-string]]
+-- [[$$hs write-line]]
+-- [[$$hs write-sequence]]
+-- [[$$hs write-string]]
+- :end1
+-- [[$$hs mismatch]]
+-- [[$$hs replace]]
+-- [[$$hs search]]
+-- [[$$hs string-equal]]
+-- [[$$hs string-greaterp]]
+-- [[$$hs string-lessp]]
+-- [[$$hs string-not-equal]]
+-- [[$$hs string-not-greaterp]]
+-- [[$$hs string-not-lessp]]
+-- [[$$hs string/=]]
+-- [[$$hs string<]]
+-- [[$$hs string<=]]
+-- [[$$hs string=]]
+-- [[$$hs string>]]
+-- [[$$hs string>=]]
+- :end2
+-- [[$$hs mismatch]]
+-- [[$$hs replace]]
+-- [[$$hs search]]
+-- [[$$hs string-equal]]
+-- [[$$hs string-greaterp]]
+-- [[$$hs string-lessp]]
+-- [[$$hs string-not-equal]]
+-- [[$$hs string-not-greaterp]]
+-- [[$$hs string-not-lessp]]
+-- [[$$hs string/=]]
+-- [[$$hs string<]]
+-- [[$$hs string<=]]
+-- [[$$hs string=]]
+-- [[$$hs string>]]
+-- [[$$hs string>=]]
+- :environment
+-- [[$$hs ensure-generic-function]]
+-- [[$$hs make-load-form-saving-slots]]
+- :error
+-- [[$$hs open]]
+- :escape
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :execute
+-- [[$$hs eval-when]]
+- :expected-type
+-- [[$$hs type-error]]
+- :export
+-- [[$$hs defpackage]]
+- :external
+-- [[$$hs find-symbol]]
+-- [[$$hs intern]]
+-- [[$$hs with-package-iterator]]
+- :external-format
+-- [[$$hs compile-file]]
+-- [[$$hs load]]
+-- [[$$hs open]]
+-- [[$$hs stream-external-format]]
+- :fill
+-- [[$$hs pprint-newline]]
+- :fill-pointer
+-- [[$$hs adjust-array]]
+-- [[$$hs make-array]]
+- :format-arguments
+-- [[$$hs simple-condition]]
+- :from-end
+-- [[$$hs count]]
+-- [[$$hs count-if]]
+-- [[$$hs count-if-not]]
+-- [[$$hs delete]]
+-- [[$$hs delete-duplicates]]
+-- [[$$hs delete-if]]
+-- [[$$hs delete-if-not]]
+-- [[$$hs find]]
+-- [[$$hs find-if]]
+-- [[$$hs find-if-not]]
+-- [[$$hs mismatch]]
+-- [[$$hs nsubstitute]]
+-- [[$$hs nsubstitute-if]]
+-- [[$$hs nsubstitute-if-not]]
+-- [[$$hs position]]
+-- [[$$hs position-if]]
+-- [[$$hs position-if-not]]
+-- [[$$hs reduce]]
+-- [[$$hs remove]]
+-- [[$$hs remove-duplicates]]
+-- [[$$hs remove-if]]
+-- [[$$hs remove-if-not]]
+-- [[$$hs search]]
+-- [[$$hs substitute]]
+-- [[$$hs substitute-if]]
+-- [[$$hs substitute-if-not]]
+- :generic-function
+-- [[$$hs define-method-combination]]
+- :generic-function-class
+-- [[$$hs defgeneric]]
+-- [[$$hs ensure-generic-function]]
+- :gensym
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :host
+-- [[$$hs make-pathname]]
+-- [[$$hs wild-pathname-p]]
+- :identity
+-- [[$$hs print-unreadable-object]]
+- :identity-with-one-argument
+-- [[$$hs define-method-combination]]
+- :ieee-floating-point
+-- [[$$hs *features*]]
+- :if-does-not-exist
+-- [[$$hs load]]
+-- [[$$hs open]]
+- :if-exists
+-- [[$$hs open]]
+- :import-from
+-- [[$$hs defpackage]]
+- :include
+-- [[$$hs defstruct]]
+- :index
+-- [[$$hs with-input-from-string]]
+- :inherited
+-- [[$$hs find-symbol]]
+-- [[$$hs intern]]
+-- [[$$hs with-package-iterator]]
+- :init-form
+-- [[$$hs defclass]]
+- :initarg
+-- [[$$hs defclass]]
+-- [[$$hs define-condition]]
+-- [[$$hs reinitialize-instance]]
+-- [[$$hs shared-initialize]]
+-- [[$$hs update-instance-for-different-class]]
+-- [[$$hs update-instance-for-redefined-class]]
+- :initform
+-- [[$$hs defclass]]
+-- [[$$hs define-condition]]
+-- [[$$hs initialize-instance]]
+-- [[$$hs shared-initialize]]
+-- [[$$hs slot-unbound]]
+-- [[$$hs update-instance-for-different-class]]
+-- [[$$hs update-instance-for-redefined-class]]
+- :initial-contents
+-- [[$$hs adjust-array]]
+-- [[$$hs make-array]]
+- :initial-element
+-- [[$$hs adjust-array]]
+-- [[$$hs make-array]]
+-- [[$$hs make-list]]
+-- [[$$hs make-sequence]]
+-- [[$$hs make-string]]
+- :initial-offset
+-- [[$$hs defstruct]]
+- :initial-value
+-- [[$$hs reduce]]
+- :input
+-- [[$$hs open]]
+- :installed
+-- Pathname Components
+- :instance
+-- [[$$hs defclass]]
+-- [[$$hs define-condition]]
+- :interactive
+-- [[$$hs invoke-restart-interactively]]
+-- [[$$hs restart-case]]
+- :interactive-function
+-- [[$$hs invoke-restart-interactively]]
+-- [[$$hs restart-bind]]
+- :intern
+-- [[$$hs defpackage]]
+- :internal
+-- [[$$hs find-symbol]]
+-- [[$$hs intern]]
+-- [[$$hs with-package-iterator]]
+- :invert
+-- [[$$hs *print-case*]]
+-- [[$$hs readtable-case]]
+- :io
+-- [[$$hs open]]
+- :junk-allowed
+-- [[$$hs parse-integer]]
+-- [[$$hs parse-namestring]]
+- :key
+-- [[$$hs adjoin]]
+-- [[$$hs assoc]]
+-- [[$$hs assoc-if]]
+-- [[$$hs assoc-if-not]]
+-- [[$$hs count]]
+-- [[$$hs count-if]]
+-- [[$$hs count-if-not]]
+-- [[$$hs delete]]
+-- [[$$hs delete-duplicates]]
+-- [[$$hs delete-if]]
+-- [[$$hs delete-if-not]]
+-- [[$$hs find]]
+-- [[$$hs find-if]]
+-- [[$$hs find-if-not]]
+-- [[$$hs intersection]]
+-- [[$$hs member]]
+-- [[$$hs member-if]]
+-- [[$$hs member-if-not]]
+-- [[$$hs merge]]
+-- [[$$hs mismatch]]
+-- [[$$hs nintersection]]
+-- [[$$hs nset-difference]]
+-- [[$$hs nset-exclusive-or]]
+-- [[$$hs nsublis]]
+-- [[$$hs nsubst]]
+-- [[$$hs nsubst-if]]
+-- [[$$hs nsubst-if-not]]
+-- [[$$hs nsubstitute]]
+-- [[$$hs nsubstitute-if]]
+-- [[$$hs nsubstitute-if-not]]
+-- [[$$hs nunion]]
+-- [[$$hs position]]
+-- [[$$hs position-if]]
+-- [[$$hs position-if-not]]
+-- [[$$hs pushnew]]
+-- [[$$hs rassoc]]
+-- [[$$hs rassoc-if]]
+-- [[$$hs rassoc-if-not]]
+-- [[$$hs reduce]]
+-- [[$$hs remove]]
+-- [[$$hs remove-duplicates]]
+-- [[$$hs remove-if]]
+-- [[$$hs remove-if-not]]
+-- [[$$hs search]]
+-- [[$$hs set-difference]]
+-- [[$$hs set-exclusive-or]]
+-- [[$$hs sort]]
+-- [[$$hs stable-sort]]
+-- [[$$hs sublis]]
+-- [[$$hs subsetp]]
+-- [[$$hs subst]]
+-- [[$$hs subst-if]]
+-- [[$$hs subst-if-not]]
+-- [[$$hs substitute]]
+-- [[$$hs substitute-if]]
+-- [[$$hs substitute-if-not]]
+-- [[$$hs union]]
+- :lambda-list
+-- [[$$hs ensure-generic-function]]
+- :length
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :level
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :line
+-- [[$$hs pprint-tab]]
+- :line-relative
+-- [[$$hs pprint-tab]]
+- :linear
+-- [[$$hs pprint-newline]]
+- :lines
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :load-toplevel
+-- [[$$hs eval-when]]
+- :local
+-- [[$$hs make-pathname]]
+-- [[$$hs pathname-device]]
+-- [[$$hs pathname-directory]]
+-- [[$$hs pathname-host]]
+-- [[$$hs pathname-name]]
+-- [[$$hs pathname-type]]
+-- [[$$hs pathname-version]]
+-- Pathname Components
+- :mandatory
+-- [[$$hs pprint-newline]]
+- :metaclass
+-- [[$$hs defclass]]
+- :method
+-- [[$$hs defgeneric]]
+- :method-class
+-- [[$$hs defgeneric]]
+-- [[$$hs ensure-generic-function]]
+- :method-combination
+-- [[$$hs defgeneric]]
+-- [[$$hs define-method-combination]]
+-- [[$$hs ensure-generic-function]]
+- :miser
+-- [[$$hs pprint-newline]]
+- :miser-width
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :most-specific-first
+-- [[$$hs defgeneric]]
+-- [[$$hs define-method-combination]]
+- :most-specific-last
+-- [[$$hs defgeneric]]
+-- [[$$hs define-method-combination]]
+- :name
+-- [[$$hs make-pathname]]
+-- [[$$hs wild-pathname-p]]
+- :named
+-- [[$$hs defstruct]]
+- :new-version
+-- [[$$hs open]]
+- :newest
+-- [[$$hs merge-pathnames]]
+-- [[$$hs open]]
+-- Pathname Components
+- :nicknames
+-- [[$$hs defpackage]]
+-- [[$$hs make-package]]
+- :no-error
+-- [[$$hs handler-case]]
+- :oldest
+-- Pathname Components
+- :operands
+-- [[$$hs arithmetic-error]]
+- :operator
+-- [[$$hs define-method-combination]]
+- :order
+-- [[$$hs define-method-combination]]
+- :output
+-- [[$$hs open]]
+- :output-file
+-- [[$$hs compile-file]]
+-- [[$$hs compile-file-pathname]]
+- :override
+-- [[$$hs with-compilation-unit]]
+- :overwrite
+-- [[$$hs open]]
+- :per-line-prefix
+-- [[$$hs pprint-logical-block]]
+- :pprint-dispatch
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :pre-line-prefix
+-- [[$$hs pprint-logical-block]]
+- :predicate
+-- [[$$hs defstruct]]
+- :prefix
+-- [[$$hs pprint-logical-block]]
+- :preserve
+-- [[$$hs *print-case*]]
+-- [[$$hs readtable-case]]
+- :preserve-whitespace
+-- [[$$hs read-from-string]]
+- :pretty
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :previous
+-- Pathname Components
+- :print
+-- [[$$hs *compile-print*]]
+-- [[$$hs *compile-verbose*]]
+-- [[$$hs *load-print*]]
+-- [[$$hs *load-verbose*]]
+-- [[$$hs compile-file]]
+-- [[$$hs load]]
+- :print-function
+-- [[$$hs defstruct]]
+- :print-object
+-- [[$$hs defstruct]]
+- :probe
+-- [[$$hs open]]
+- :radix
+-- [[$$hs parse-integer]]
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :read-only
+-- [[$$hs defstruct]]
+- :readably
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :reader
+-- [[$$hs defclass]]
+-- [[$$hs define-condition]]
+- :rehash-size
+-- [[$$hs make-hash-table]]
+- :rehash-threshold
+-- [[$$hs make-hash-table]]
+- :relative
+-- [[$$hs merge-pathnames]]
+-- Pathname Components
+- :rename
+-- [[$$hs open]]
+- :rename-and-delete
+-- [[$$hs open]]
+- :report
+-- [[$$hs define-condition]]
+-- [[$$hs restart-case]]
+- :report-function
+-- [[$$hs restart-bind]]
+- :required
+-- [[$$hs define-method-combination]]
+- :right-margin
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs prin1-to-string]]
+-- [[$$hs princ]]
+-- [[$$hs princ-to-string]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+-- [[$$hs write-to-string]]
+- :section
+-- [[$$hs pprint-tab]]
+- :section-relative
+-- [[$$hs pprint-tab]]
+- :shadow
+-- [[$$hs defpackage]]
+- :shadowing-import-from
+-- [[$$hs defpackage]]
+- :size
+-- [[$$hs defpackage]]
+-- [[$$hs make-hash-table]]
+- :slot-names
+-- [[$$hs make-load-form-saving-slots]]
+- :start
+-- [[$$hs count]]
+-- [[$$hs count-if]]
+-- [[$$hs count-if-not]]
+-- [[$$hs delete]]
+-- [[$$hs delete-duplicates]]
+-- [[$$hs delete-if]]
+-- [[$$hs delete-if-not]]
+-- [[$$hs fill]]
+-- [[$$hs find]]
+-- [[$$hs find-if]]
+-- [[$$hs find-if-not]]
+-- [[$$hs nstring-capitalize]]
+-- [[$$hs nstring-downcase]]
+-- [[$$hs nstring-upcase]]
+-- [[$$hs nsubstitute]]
+-- [[$$hs nsubstitute-if]]
+-- [[$$hs nsubstitute-if-not]]
+-- [[$$hs parse-integer]]
+-- [[$$hs parse-namestring]]
+-- [[$$hs position]]
+-- [[$$hs position-if]]
+-- [[$$hs position-if-not]]
+-- [[$$hs read-from-string]]
+-- [[$$hs read-sequence]]
+-- [[$$hs reduce]]
+-- [[$$hs remove]]
+-- [[$$hs remove-duplicates]]
+-- [[$$hs remove-if]]
+-- [[$$hs remove-if-not]]
+-- [[$$hs string-capitalize]]
+-- [[$$hs string-downcase]]
+-- [[$$hs string-upcase]]
+-- [[$$hs substitute]]
+-- [[$$hs substitute-if]]
+-- [[$$hs substitute-if-not]]
+-- [[$$hs with-input-from-string]]
+-- [[$$hs write-line]]
+-- [[$$hs write-sequence]]
+-- [[$$hs write-string]]
+- :start1
+-- [[$$hs mismatch]]
+-- [[$$hs replace]]
+-- [[$$hs search]]
+-- [[$$hs string-equal]]
+-- [[$$hs string-greaterp]]
+-- [[$$hs string-lessp]]
+-- [[$$hs string-not-equal]]
+-- [[$$hs string-not-greaterp]]
+-- [[$$hs string-not-lessp]]
+-- [[$$hs string/=]]
+-- [[$$hs string<]]
+-- [[$$hs string<=]]
+-- [[$$hs string=]]
+-- [[$$hs string>]]
+-- [[$$hs string>=]]
+- :start2
+-- [[$$hs mismatch]]
+-- [[$$hs replace]]
+-- [[$$hs search]]
+-- [[$$hs string-equal]]
+-- [[$$hs string-greaterp]]
+-- [[$$hs string-lessp]]
+-- [[$$hs string-not-equal]]
+-- [[$$hs string-not-greaterp]]
+-- [[$$hs string-not-lessp]]
+-- [[$$hs string/=]]
+-- [[$$hs string<]]
+-- [[$$hs string<=]]
+-- [[$$hs string=]]
+-- [[$$hs string>]]
+-- [[$$hs string>=]]
+- :stream
+-- [[$$hs pprint]]
+-- [[$$hs prin1]]
+-- [[$$hs princ]]
+-- [[$$hs print]]
+-- [[$$hs write]]
+- :suffix
+-- [[$$hs pprint-logical-block]]
+- :supersede
+-- [[$$hs open]]
+- :test
+-- [[$$hs adjoin]]
+-- [[$$hs assoc]]
+-- [[$$hs assoc-if]]
+-- [[$$hs assoc-if-not]]
+-- [[$$hs complement]]
+-- [[$$hs count]]
+-- [[$$hs count-if]]
+-- [[$$hs count-if-not]]
+-- [[$$hs delete]]
+-- [[$$hs delete-duplicates]]
+-- [[$$hs delete-if]]
+-- [[$$hs delete-if-not]]
+-- [[$$hs equalp]]
+-- [[$$hs find]]
+-- [[$$hs find-if]]
+-- [[$$hs find-if-not]]
+-- [[$$hs intersection]]
+-- [[$$hs make-hash-table]]
+-- [[$$hs member]]
+-- [[$$hs member-if]]
+-- [[$$hs member-if-not]]
+-- [[$$hs mismatch]]
+-- [[$$hs nintersection]]
+-- [[$$hs nset-difference]]
+-- [[$$hs nset-exclusive-or]]
+-- [[$$hs nsublis]]
+-- [[$$hs nsubst]]
+-- [[$$hs nsubst-if]]
+-- [[$$hs nsubst-if-not]]
+-- [[$$hs nsubstitute]]
+-- [[$$hs nsubstitute-if]]
+-- [[$$hs nsubstitute-if-not]]
+-- [[$$hs nunion]]
+-- [[$$hs position]]
+-- [[$$hs position-if]]
+-- [[$$hs position-if-not]]
+-- [[$$hs pushnew]]
+-- [[$$hs rassoc]]
+-- [[$$hs rassoc-if]]
+-- [[$$hs rassoc-if-not]]
+-- [[$$hs remove]]
+-- [[$$hs remove-duplicates]]
+-- [[$$hs remove-if]]
+-- [[$$hs remove-if-not]]
+-- [[$$hs restart-case]]
+-- [[$$hs search]]
+-- [[$$hs set-difference]]
+-- [[$$hs set-exclusive-or]]
+-- [[$$hs sublis]]
+-- [[$$hs subsetp]]
+-- [[$$hs subst]]
+-- [[$$hs subst-if]]
+-- [[$$hs subst-if-not]]
+-- [[$$hs substitute]]
+-- [[$$hs substitute-if]]
+-- [[$$hs substitute-if-not]]
+-- [[$$hs tree-equal]]
+-- [[$$hs union]]
+- :test-function
+-- [[$$hs restart-bind]]
+- :test-not
+-- [[$$hs adjoin]]
+-- [[$$hs assoc]]
+-- [[$$hs assoc-if]]
+-- [[$$hs assoc-if-not]]
+-- [[$$hs complement]]
+-- [[$$hs count]]
+-- [[$$hs count-if]]
+-- [[$$hs count-if-not]]
+-- [[$$hs delete]]
+-- [[$$hs delete-duplicates]]
+-- [[$$hs delete-if]]
+-- [[$$hs delete-if-not]]
+-- [[$$hs find]]
+-- [[$$hs find-if]]
+-- [[$$hs find-if-not]]
+-- [[$$hs intersection]]
+-- [[$$hs member]]
+-- [[$$hs member-if]]
+-- [[$$hs member-if-not]]
+-- [[$$hs mismatch]]
+-- [[$$hs nintersection]]
+-- [[$$hs nset-difference]]
+-- [[$$hs nset-exclusive-or]]
+-- [[$$hs nsublis]]
+-- [[$$hs nsubst]]
+-- [[$$hs nsubst-if]]
+-- [[$$hs nsubst-if-not]]
+-- [[$$hs nsubstitute]]
+-- [[$$hs nsubstitute-if]]
+-- [[$$hs nsubstitute-if-not]]
+-- [[$$hs nunion]]
+-- [[$$hs position]]
+-- [[$$hs position-if]]
+-- [[$$hs position-if-not]]
+-- [[$$hs pushnew]]
+-- [[$$hs rassoc]]
+-- [[$$hs rassoc-if]]
+-- [[$$hs rassoc-if-not]]
+-- [[$$hs remove]]
+-- [[$$hs remove-duplicates]]
+-- [[$$hs remove-if]]
+-- [[$$hs remove-if-not]]
+-- [[$$hs search]]
+-- [[$$hs set-difference]]
+-- [[$$hs set-exclusive-or]]
+-- [[$$hs sublis]]
+-- [[$$hs subsetp]]
+-- [[$$hs subst]]
+-- [[$$hs subst-if]]
+-- [[$$hs subst-if-not]]
+-- [[$$hs substitute]]
+-- [[$$hs substitute-if]]
+-- [[$$hs substitute-if-not]]
+-- [[$$hs tree-equal]]
+-- [[$$hs union]]
+- :type
+-- [[$$hs defclass]]
+-- [[$$hs define-condition]]
+-- [[$$hs defstruct]]
+-- [[$$hs make-pathname]]
+-- [[$$hs print-unreadable-object]]
+-- [[$$hs type-of]]
+-- [[$$hs wild-pathname-p]]
+- :unspecific
+-- [[$$hs make-pathname]]
+-- Pathname Components
+-- [[$$hs user-homedir-pathname]]
+- :up
+-- Pathname Components
+- :upcase
+-- [[$$hs *print-case*]]
+-- [[$$hs readtable-case]]
+- :use
+-- [[$$hs defpackage]]
+-- [[$$hs make-package]]
+- :verbose
+-- [[$$hs *compile-print*]]
+-- [[$$hs *compile-verbose*]]
+-- [[$$hs *load-print*]]
+-- [[$$hs *load-verbose*]]
+-- [[$$hs compile-file]]
+-- [[$$hs ensure-directories-exist]]
+-- [[$$hs load]]
+- :version
+-- [[$$hs make-pathname]]
+-- [[$$hs wild-pathname-p]]
+- :wild
+-- [[$$hs make-pathname]]
+-- [[$$hs merge-pathnames]]
+-- [[$$hs pathname-match-p]]
+-- [[$$hs translate-pathname]]
+- :wild-inferiors
+-- [[$$hs make-pathname]]
+-- Pathname Components
+- :writer
+-- [[$$hs defclass]]
+-- [[$$hs define-condition]]
+- :x3j13
+-- [[$$hs *features*]]
+
