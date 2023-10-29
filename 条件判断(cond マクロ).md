@@ -1,5 +1,5 @@
 <!-- (ctime 1228888426 cuser nil mtime 1350654822 muser nil) -->
-[[$$tag 制御構造]]
+[[制御構造]]
 # 条件判断(cond :マクロ)
 他の言語でいう if-then-else に相当する機能です。
 

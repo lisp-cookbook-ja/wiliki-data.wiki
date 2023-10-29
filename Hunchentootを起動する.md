@@ -1,5 +1,5 @@
 <!-- (ctime 1292947409 cuser nil mtime 1292947883 muser nil) -->
-[[$$tag Hunchentoot Webサーバ]]
+[[Hunchentoot]] [[Webサーバ]]
 
 acceptorクラスのインスタンスを作り、startを呼ぶことで、ウェブサーバとしての動作を開始します。
 

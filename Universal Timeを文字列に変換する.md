@@ -1,5 +1,5 @@
 <!-- (ctime 1227414526 cuser nil mtime 1227414526 muser nil) -->
-[[$$tag 日付と時刻]]
+[[日付と時刻]]
 # Universal Timeを文字列に変換する
 ライブラリで提供されていることも多い。[[ライブラリ:KMRCL]]等
 

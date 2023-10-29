@@ -1,6 +1,6 @@
 <!-- (ctime 1227511770 cuser nil mtime 1227511888 muser nil) -->
 * asdf-installでインストールできるもの
-[[$$tag asdf-install asdf ANSI規定外]]
+[[asdf-install]] [[asdf]] [[ANSI規定外]]
 
 asdf-install:installで引数として処理できるものには、
 # パッケージの名前(キーワードで渡す)

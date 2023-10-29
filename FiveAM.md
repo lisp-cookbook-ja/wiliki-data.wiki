@@ -1,5 +1,5 @@
 <!-- (ctime 1460645375 cuser nil mtime 1660192441 muser nil) -->
-[[$$tag ライブラリ テスト FiveAM]]
+[[ライブラリ]] [[テスト]] [[FiveAM]]
 
 [https://fiveam.common-lisp.dev/ FiveAM]はシンプルな[http://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%86%E3%82%B9%E3%83%88#.E5.8D.98.E4.BD.93.E3.83.86.E3.82.B9.E3.83.88.E3.81.A8.E7.B5.90.E5.90.88.E3.83.86.E3.82.B9.E3.83.88 ユニットテスト]フレームワークです。
 

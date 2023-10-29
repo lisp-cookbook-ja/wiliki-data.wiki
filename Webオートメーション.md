@@ -1,5 +1,5 @@
 <!-- (ctime 1231579501 cuser nil mtime 1431153441 muser nil) -->
-[[$$tag Webオートメーション]]
+[[Webオートメーション]]
 
 # Webオートメーション
 

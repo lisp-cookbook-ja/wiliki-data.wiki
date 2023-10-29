@@ -1,5 +1,5 @@
 <!-- (ctime 1292927796 cuser nil mtime 1292927979 muser nil) -->
-[[$$tag Webサーバ]]
+[[Webサーバ]]
 
 - [[cl-http]]
 - [[Hunchentoot]]

@@ -1,5 +1,5 @@
 <!-- (ctime 1227971790 cuser nil mtime 1228812722 muser nil) -->
-[[$$tag 参考文献]]
+[[参考文献]]
 
 # COMMON LISP 第2版
 

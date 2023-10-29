@@ -1,5 +1,5 @@
 <!-- (ctime 1529824426 cuser nil mtime 1529824426 muser nil) -->
-[[$$tag 開発環境 SLIME]]
+[[開発環境]] [[SLIME]]
 
 処理系によって、サポートされている機能や、[http://en.wikipedia.org/wiki/Stack_trace バックトレース]のフォーマットなどに違いがあります。
 

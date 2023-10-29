@@ -1,5 +1,5 @@
 <!-- (ctime 1432435430 cuser nil mtime 1432435430 muser nil) -->
-[[$$tag コマンドライン trivial-shell ライブラリ]]
+[[コマンドライン]] [[trivial-shell]] [[ライブラリ]]
 
 [[CLiki:trivial-shell]]はシェルの呼び出し機能の処理系ごとの違いを吸収して可搬性を向上させるライブラリ
 

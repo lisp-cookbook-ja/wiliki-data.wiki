@@ -1,5 +1,5 @@
 <!-- (ctime 1457056251 cuser nil mtime 1457278229 muser nil) -->
-[[$$tag 数値]]
+[[数値]]
 
 # x の n 乗の計算
 [expt](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) 関数を使います。[exp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) 関数の関連関数で，''b^x = e^x log b'' という定義に基づいています。そのため整数乗だけではなく実数乗の計算も対応しています。なので n乗根も求められます。

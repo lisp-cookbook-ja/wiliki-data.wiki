@@ -1,5 +1,5 @@
 <!-- (ctime 1605275555 cuser nil mtime 1605275555 muser nil) -->
-[[$$tag 制御構造]]
+[[制御構造]]
 # go to
 
 手続き型言語でいうところのgo to文も使えます。

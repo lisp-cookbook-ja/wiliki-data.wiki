@@ -1,5 +1,5 @@
 <!-- (ctime 1227424335 cuser nil mtime 1431159651 muser nil) -->
-[[$$tag インターネットサービス drakma ライブラリ]]
+[[インターネットサービス]] [[drakma]] [[ライブラリ]]
 # 特定のURLからドキュメントを抽出する
 [[CLiki:drakma]]を利用
 

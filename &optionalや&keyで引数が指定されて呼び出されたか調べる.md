@@ -1,5 +1,5 @@
 <!-- (ctime 1291650200 cuser nil mtime 1291650200 muser nil) -->
-[[$$tag 関数]]
+[[関数]]
 
 # &optionalや&keyで引数が指定されて呼び出されたか調べる
 

@@ -1,5 +1,5 @@
 <!-- (ctime 1227415897 cuser nil mtime 1350654802 muser nil) -->
-[[$$tag 制御構造]]
+[[制御構造]]
 # 条件判断(case文)
 C言語やJavaの switch-case に似た機能です。
 

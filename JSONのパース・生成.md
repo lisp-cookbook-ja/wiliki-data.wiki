@@ -1,5 +1,5 @@
 <!-- (ctime 1346850276 cuser nil mtime 1346932427 muser nil) -->
-[[$$tag JSON cl-json yason]]
+[[JSON]] [[cl-json]] [[yason]]
 
 [http://ja.wikipedia.org/wiki/JavaScript_Object_Notation JSON]を扱う場合、専用のライブラリを使うと簡単です。
 

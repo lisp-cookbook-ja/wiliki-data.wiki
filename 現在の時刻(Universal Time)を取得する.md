@@ -1,5 +1,5 @@
 <!-- (ctime 1227414467 cuser nil mtime 1227414468 muser nil) -->
-[[$$tag 日付と時刻]]
+[[日付と時刻]]
 # 現在の時刻(Universal Time)を取得する
 get-universal-timeで取得できる
 

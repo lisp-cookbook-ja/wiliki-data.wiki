@@ -1,5 +1,5 @@
 <!-- (ctime 1460644309 cuser nil mtime 1460644309 muser nil) -->
-[[$$tag prove テストフレームワーク]]
+[[prove]] [[テストフレームワーク]]
 
 https://github.com/fukamachi/prove
 
@@ -13,7 +13,7 @@ https://github.com/fukamachi/prove
 # 使用方法
 
 
-[[$$tag 【募集中】]]
+[[【募集中】]]
 
 [[CL-TEST-MORE]] を参照してください。
 

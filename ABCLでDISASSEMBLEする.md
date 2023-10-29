@@ -1,5 +1,5 @@
 <!-- (ctime 1230125046 cuser nil mtime 1365504930 muser nil) -->
-[[$$tag その他 ABCL]]
+[[その他]] [[ABCL]]
 
 # ABCLでDISASSEMBLEする
 

@@ -1,5 +1,5 @@
 <!-- (ctime 1227413735 cuser nil mtime 1227424805 muser nil) -->
-[[$$tag ハッシュ Alexandria ライブラリ]]
+[[ハッシュ]] [[Alexandria]] [[ライブラリ]]
 # ハッシュをシーケンス(alist、plist、その他)に変換する
 自作するか、ライブラリを利用します。
 

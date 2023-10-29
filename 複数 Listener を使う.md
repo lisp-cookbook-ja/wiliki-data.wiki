@@ -1,5 +1,5 @@
 <!-- (ctime 1252504504 cuser nil mtime 1252507229 muser nil) -->
-[[$$tag eli listener スレッド]]
+[[eli]] [[listener]] [[スレッド]]
 # 複数 Listener を使う
 - 簡単にいうと、ひとつの Lisp 上にマルチプロセスでREPLをたくさん持てるという機能です。
 

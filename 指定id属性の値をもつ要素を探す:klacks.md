@@ -1,5 +1,5 @@
 <!-- (ctime 1336648760 cuser nil mtime 1336652782 muser nil) -->
-[[$$tag FIXME]]
+[[FIXME]]
 
 下記の例では、属性idの値が'x'の要素を探します。
 

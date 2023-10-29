@@ -1,5 +1,5 @@
 <!-- (ctime 1329736499 cuser nil mtime 1331442034 muser nil) -->
-[[$$tag HTML]]
+[[HTML]]
 
 # HTMLの作成
 

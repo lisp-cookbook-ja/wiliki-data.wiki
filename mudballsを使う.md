@@ -1,5 +1,5 @@
 <!-- (ctime 1229134338 cuser nil mtime 1335997943 muser nil) -->
-[[$$tag mudballs]]
+[[mudballs]]
 # mudballsを使う
 mudballsはプロジェクトが無くなってしまいました。
 

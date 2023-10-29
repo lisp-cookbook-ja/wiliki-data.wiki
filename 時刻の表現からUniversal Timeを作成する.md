@@ -1,5 +1,5 @@
 <!-- (ctime 1227414501 cuser nil mtime 1227414501 muser nil) -->
-[[$$tag 日付と時刻]]
+[[日付と時刻]]
 # 時刻の表現からUniversal Timeを作成する
 encode-universal-timeを使用する。
 (encode-universal-time second minute hour date month year [time-zone])

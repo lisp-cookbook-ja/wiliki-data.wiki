@@ -1,5 +1,5 @@
 <!-- (ctime 1233974927 cuser nil mtime 1233975138 muser nil) -->
-[[$$tag 関数]]
+[[関数]]
 
 [setf](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)は汎変数を扱い、読み出されてくる場所(読み出す関数)に応じて関数を設定することが可能です。
 

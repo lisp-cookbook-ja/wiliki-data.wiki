@@ -1,5 +1,5 @@
 <!-- (ctime 1227969021 cuser nil mtime 1431247962 muser nil) -->
-[[$$tag コーディングスタイル 参考文献]]
+[[コーディングスタイル]] [[参考文献]]
 
 # Tutorial on Good Programming Style
 Peter Norvig氏とKent Pitman氏がまとめたCLプログラミング指南書

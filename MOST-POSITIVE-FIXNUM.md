@@ -1,5 +1,5 @@
 <!-- (ctime 1529822476 cuser nil mtime 1529822476 muser nil) -->
-[[$$tag 定数 制限]]
+[[定数]] [[制限]]
 
 [most-positive-fixnum](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)は[g:fixnum](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)の中で一番大きな値です。2^15 - 1と[array-dimension-limit](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)以上でなければならず、定数なので変更することもできません。
 

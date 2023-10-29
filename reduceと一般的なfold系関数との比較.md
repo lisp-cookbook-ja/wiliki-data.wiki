@@ -1,5 +1,5 @@
 <!-- (ctime 1331810349 cuser nil mtime 1335996460 muser nil) -->
-[[$$tag 早見表]]
+[[早見表]]
 
 *** [reduce](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)と Scheme(srfi/R6RS)のfold系関数との比較
 

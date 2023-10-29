@@ -1,5 +1,5 @@
 <!-- (ctime 1230694363 cuser nil mtime 1230694363 muser nil) -->
-[[$$tag スレッド scl]]
+[[スレッド]] [[scl]]
 
 # スレッドを生成する:ScineerCL
 

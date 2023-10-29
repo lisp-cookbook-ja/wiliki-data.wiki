@@ -1,5 +1,5 @@
 <!-- (ctime 1529821655 cuser nil mtime 1529821655 muser nil) -->
-[[$$tag 定数 制限]]
+[[定数]] [[制限]]
 
 [array-total-size-limit](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)は配列に入れることができる要素の最大数より1大きい数です。すべての配列に共通する制限で、変更はできません。具体的な値は処理系によって異なりますが、少なくとも1024より大きい数にするように決められています。
 

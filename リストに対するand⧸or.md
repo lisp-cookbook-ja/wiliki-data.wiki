@@ -1,5 +1,5 @@
 <!-- (ctime 1507662958 cuser nil mtime 1507662958 muser nil) -->
-[[$$tag リスト]]
+[[リスト]]
 
 [and](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) マクロや [or](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) マクロは引数の一部を評価した段階で値が確定する場合、それ以降の引数の評価を打ち切ります。例えば [and](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) マクロで最初の引数が偽だった場合、それ以降の引数の値に関わらず結果は偽となるので、そこで評価が打ち切られます。
 

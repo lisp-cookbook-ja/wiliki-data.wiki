@@ -1,5 +1,5 @@
 <!-- (ctime 1292893400 cuser nil mtime 1299547197 muser nil) -->
-[[$$tag ライブラリ管理]]
+[[ライブラリ管理]]
 
 [[CLiki:Quicklisp]]はZach Beaneが開発しているライブラリ管理ツールです。まだBetaリリースですが、多くのライブラリが登録されておりLinux,Mac,Windowsにも対応しています。
 

@@ -1,5 +1,5 @@
 <!-- (ctime 1252164417 cuser nil mtime 1252324712 muser nil) -->
-[[$$tag eli]]
+[[eli]]
 - [[基本的構成を確立する]] (Lispひとつ Emacsひとつ Listenerひとつ)
 - [[複数 Listener を使う]]
 - [[起動済みの Lisp に Emacs を接続する]]

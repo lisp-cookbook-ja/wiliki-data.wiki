@@ -1,5 +1,5 @@
 <!-- (ctime 1529825505 cuser nil mtime 1573371720 muser nil) -->
-[[$$tag SLIME]]
+[[SLIME]]
 
 Emacsに付属するcl-indent.elの機能を拡張した[[SLIME]]のcontribモジュールです。インデントのスタイルを定義でき、common-lisp-set-styleコマンドで切り替えられるようになっています。
 

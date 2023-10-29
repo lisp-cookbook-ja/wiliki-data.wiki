@@ -1,5 +1,5 @@
 <!-- (ctime 1229489628 cuser nil mtime 1229489727 muser nil) -->
-[[$$tag SLIME]]
+[[SLIME]]
 
 # SLIME:日本語関係の設定:LispWorks
 

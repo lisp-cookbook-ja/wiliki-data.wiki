@@ -1,5 +1,5 @@
 <!-- (ctime 1227424464 cuser nil mtime 1228812075 muser nil) -->
-[[$$tag インターネットサービス url-rewrite ライブラリ]]
+[[インターネットサービス]] [[url-rewrite]] [[ライブラリ]]
 # URIエンコード
 [[ライブラリ:url-rewrite]]を利用した例
 

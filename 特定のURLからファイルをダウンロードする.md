@@ -1,5 +1,5 @@
 <!-- (ctime 1431153805 cuser nil mtime 1431269795 muser nil) -->
-[[$$tag インターネットサービス trivial-http ライブラリ]]
+[[インターネットサービス]] [[trivial-http]] [[ライブラリ]]
 # 特定のURLからファイルをダウンロードする	
 [[CLiki:trivial-http]]を利用
 

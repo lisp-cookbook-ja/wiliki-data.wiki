@@ -1,5 +1,5 @@
 <!-- (ctime 1229489124 cuser nil mtime 1529824240 muser nil) -->
-[[$$tag 開発環境 SLIME]]
+[[開発環境]] [[SLIME]]
 
 - [[SLIME:日本語関係の設定]]
 

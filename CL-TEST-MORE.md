@@ -1,5 +1,5 @@
 <!-- (ctime 1294028420 cuser nil mtime 1460644076 muser nil) -->
-[[$$tag CL-TEST-MORE テストフレームワーク]]
+[[CL-TEST-MORE]] [[テストフレームワーク]]
 
 https://github.com/fukamachi/cl-test-more
 

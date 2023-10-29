@@ -1,5 +1,5 @@
 <!-- (ctime 1231232078 cuser nil mtime 1336654189 muser nil) -->
-[[$$tag インターネットサービス HTML]]
+[[インターネットサービス]] [[HTML]]
 
 # HTML を処理する
 

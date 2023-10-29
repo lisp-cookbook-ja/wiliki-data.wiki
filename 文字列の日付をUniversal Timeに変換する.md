@@ -1,5 +1,5 @@
 <!-- (ctime 1227414826 cuser nil mtime 1231835076 muser nil) -->
-[[$$tag 日付と時刻 metatilities net-telent-date local-time]]
+[[日付と時刻]] [[metatilities]] [[net-telent-date]] [[local-time]]
 # 文字列の日付をUniversal Timeに変換する
 パーズするライブラリが様々存在するので利用できます。
 
