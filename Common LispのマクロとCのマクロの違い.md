@@ -13,5 +13,5 @@
 
 # 参考文献
 - D-Expressions:  Lisp Power, Dylan Style
--- https://people.csail.mit.edu/jrb/Projects/dexprs.pdf
+   - https://people.csail.mit.edu/jrb/Projects/dexprs.pdf
 

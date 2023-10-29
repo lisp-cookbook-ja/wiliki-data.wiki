@@ -1,8 +1,8 @@
 <!-- (ctime 1454336086 cuser nil mtime 1454336086 muser nil) -->
 * 環境構築手順
 # Tcl/Tk の環境をインストールする
--- 参考 : [https://www.tcl.tk/software/tcltk/ Tcl/Tk Software] (Tcl Developer Site)
--- 2016 年現在：ActiveTcl が有力
+   - 参考 : [https://www.tcl.tk/software/tcltk/ Tcl/Tk Software] (Tcl Developer Site)
+   - 2016 年現在：ActiveTcl が有力
 # LTK を Lisp環境で使用できるようにする
 
 ```cl
