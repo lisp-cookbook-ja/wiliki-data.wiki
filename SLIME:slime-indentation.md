@@ -50,7 +50,7 @@ Specify Common Lisp indentation style:
 
 # インデント例
 
-# ラムダリスト
+## ラムダリスト
 
 
 ```cl
@@ -76,7 +76,7 @@ Specify Common Lisp indentation style:
   t)
 ```
 
-# if
+## if
 
 
 ```cl
@@ -91,7 +91,7 @@ Specify Common Lisp indentation style:
   nil)
 ```
 
-# case
+## case
 
 
 ```cl
@@ -110,7 +110,7 @@ Specify Common Lisp indentation style:
      :even))
 ```
 
-# loop
+## loop
 
 
 ```cl

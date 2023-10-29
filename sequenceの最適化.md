@@ -3,7 +3,7 @@
 
 これらの項目を制限したり、特定化することによって最適化します。
 
-# リストかベクタか
+## リストかベクタか
 [sequence](http://www.lispworks.com/reference/HyperSpec/Body/t_seq.htm)には主なところでは、[list](http://www.lispworks.com/reference/HyperSpec/Body/a_list.htm)、[vector](http://www.lispworks.com/reference/HyperSpec/Body/a_vector.htm)、[string](http://www.lispworks.com/reference/HyperSpec/Body/a_string.htm)があります。リストは要素にアクセスするのに最悪の場合O(n)(nはリストの長さ)のコストがかかりますが、ベクタは、長さによらずO(1)です。
 
 ランダムアクセスや要素をシャッフルするような場合は、劇的にパフォーマンスが違ってきますが、配列を使うべきところにリストを使ってしまうのは、lispプログラマの古典的な問題として知られています。
@@ -14,7 +14,7 @@
 ||リスト||不可能(ポインタが指すものの型は指定できない)||可||不向き||可||可||
 ||ベクタ||可能||可変長(固定の方が効率は良い)||可||可||不向き||
 
-# ベクタの最適化(要素の型を指定する)
+## ベクタの最適化(要素の型を指定する)
 ベクタの型を指定しての最適化で最適化される点には2つあります。
 # 処理速度の向上(主にアクセサとの連携で)
 # データ容量の縮小
@@ -47,13 +47,13 @@
 (simple-array (unsigned-byte 8) (*))
 ```
 など
-# 型を指定した例
+## 型を指定した例
 
 ```cl
 ;; 要素数
 (defconstant 100_000_000 (expt 10 8))
 ```
-**** vectorを指定 (fill-pointerあり、adjustable)
+#### vectorを指定 (fill-pointerあり、adjustable)
 
 ```cl
 (declaim (vector *big-vector-vector*))
@@ -74,7 +74,7 @@ Intel(R) Core(TM)2 Duo CPU     P8600  @ 2.40GHz
  |------------------------------------------------------------|#
 ```
 
-**** simple-vectorを指定(make-arrayでパラメータを指定しない場合のデフォルト)
+#### simple-vectorを指定(make-arrayでパラメータを指定しない場合のデフォルト)
 
 ```cl
 (declaim (simple-vector *big-vector-simple-vector*))
@@ -94,7 +94,7 @@ Intel(R) Core(TM)2 Duo CPU     P8600  @ 2.40GHz
  |------------------------------------------------------------|#
 ```
 
-**** 要素を(unsigned-byte 8)にしたベクタ (simple-array (unsigned-byte 8) (*))
+#### 要素を(unsigned-byte 8)にしたベクタ (simple-array (unsigned-byte 8) (*))
 
 ```cl
 (declaim ((simple-array (unsigned-byte 8) (*))
@@ -117,7 +117,7 @@ Intel(R) Core(TM)2 Duo CPU     P8600  @ 2.40GHz
  |------------------------------------------------------------|#
 ```
 
-**** bit-vectorを指定
+#### bit-vectorを指定
 
 ```cl
 (declaim ((bit-vector 100000000) *big-vector-bit-vector*))
@@ -137,7 +137,7 @@ Evaluation took:
 Intel(R) Core(TM)2 Duo CPU     P8600  @ 2.40GHz
  |------------------------------------------------------------|#
 ```
-*** アクセサで扱う型を指定しての最適化
+### アクセサで扱う型を指定しての最適化
 上記のベクタの型を指定しての最適化と併せ、アクセサで扱う型も特定化することで高速化します
 
 ```cl

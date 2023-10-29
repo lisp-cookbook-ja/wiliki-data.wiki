@@ -48,7 +48,7 @@ Evaluation took:
 Intel(R) Core(TM)2 Duo CPU     P8600  @ 2.40GHz
  |------------------------------------------------------------|#
 ```
-*** +と (lambda (x y) (+ x y))の違い (sbclの場合)
+### +と (lambda (x y) (+ x y))の違い (sbclの場合)
 
 ```cl
 (disassemble (lambda (x y) (+ x y)))

@@ -3,7 +3,7 @@
 
 # HTMLの作成
 
-# net.html.generator
+## net.html.generator
 
 FranzのAllegroServeの一部です。リストで表現したツリーからHTMLを出力するためのライブラリです。
 
@@ -23,7 +23,7 @@ FranzのAllegroServeの一部です。リストで表現したツリーからHTM
 
 また、*html-stream*を簡単に設定するために、net.html.generator:html-streamというマクロも用意されています。
 
-*** 使用例
+### 使用例
 
 
 ```cl

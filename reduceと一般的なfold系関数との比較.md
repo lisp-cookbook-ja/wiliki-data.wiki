@@ -1,7 +1,7 @@
 <!-- (ctime 1331810349 cuser nil mtime 1335996460 muser nil) -->
 [[早見表]]
 
-*** [reduce](http://www.lispworks.com/reference/HyperSpec/Body/f_reduce.htm)と Scheme(srfi/R6RS)のfold系関数との比較
+### [reduce](http://www.lispworks.com/reference/HyperSpec/Body/f_reduce.htm)と Scheme(srfi/R6RS)のfold系関数との比較
 
 ```cl
 ;;; (fold-left op 'z '(a b c d))
@@ -14,7 +14,7 @@
 (reduce (lambda (x y) (op y x)) '(a b c d) :initial-value 'z)
 ```
 
-**** consと組み合せた場合
+#### consと組み合せた場合
 
 ```cl
 (reduce #'cons '(a b c d) :initial-value 'z)
@@ -27,7 +27,7 @@
 ;=>  (D C B A . Z)
 ```
 
-**** その他の違い
+#### その他の違い
 [reduce](http://www.lispworks.com/reference/HyperSpec/Body/f_reduce.htm) は[sequence](http://www.lispworks.com/reference/HyperSpec/Body/t_seq.htm)全般で利用できる
 
 ```cl

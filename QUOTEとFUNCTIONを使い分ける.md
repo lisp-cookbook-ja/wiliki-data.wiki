@@ -5,7 +5,7 @@
 
 関数を引数として渡す書法では、[function](http://www.lispworks.com/reference/HyperSpec/Body/a_fn.htm)(#')や[quote](http://www.lispworks.com/reference/HyperSpec/Body/s_quote.htm)(')が使われますが、使われる状況によって意味合いが変ってくることがあります。
 
-*** 局所関数と大域関数
+### 局所関数と大域関数
 [quote](http://www.lispworks.com/reference/HyperSpec/Body/s_quote.htm)では、大域の関数を参照([symbol-function](http://www.lispworks.com/reference/HyperSpec/Body/f_symb_1.htm)の値と同じ)しますが、[function](http://www.lispworks.com/reference/HyperSpec/Body/a_fn.htm)ではもっとも内側のスコープの関数を参照します。
 
 ```cl
@@ -23,6 +23,6 @@
 ;=> ("local foo!!! => 1 2 3" "global foo!!! => 1 2 3")
 ```
 
-*** もう少し詳しい説明
+### もう少し詳しい説明
 - [[QUOTEとFUNCTIONを使い分ける:もう少し詳しい説明]]
 

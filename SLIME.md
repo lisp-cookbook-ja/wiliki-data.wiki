@@ -39,7 +39,7 @@
 
 # インストール
 
-# UNIX系OS
+## UNIX系OS
 
 SLIMEをダウンロードします。[http://common-lisp.net/project/slime/ ウェブサイト]から、[http://common-lisp.net/project/slime/snapshots/slime-current.tgz CVSスナップショット]をダウンロードするのが簡単です。
 
@@ -60,11 +60,11 @@ cvs -d :pserver:anonymous:anonymous@common-lisp.net:/project/slime/cvsroot co sl
 
 好きな場所に展開、あるいはチェックアウトしてください。頻繁に新しいバージョンに更新するつもりなら、権限の関係上、自分のホームディレクトリの下に置くと良いでしょう。
 
-# Windows
+## Windows
 
 SLIMEをダウンロードして展開し、フォルダごとEmacsのsite-lispフォルダにコピーします。
 
-# Emacsの設定
+## Emacsの設定
 
 .emacsに設定を追加します。
 
@@ -87,7 +87,7 @@ SLIMEをダウンロードして展開し、フォルダごとEmacsのsite-lisp�
 
 # 設定
 
-# 文字コード
+## 文字コード
 
 SLIMEが処理系と通信するときに使うエンコーディングを、slime-net-coding-systemで設定できます。処理系との間で設定に食い違いがあると、日本語を正しく扱えません。
 
@@ -96,7 +96,7 @@ SLIMEが処理系と通信するときに使うエンコーディングを、sli
 (setq slime-net-coding-system 'utf-8-unix)
 ```
 
-# SLIMEとSKKとの衝突を回避する設定
+## SLIMEとSKKとの衝突を回避する設定
 
 特定の場面で、SLIMEとSKKとの間でスペースキーのキーバインドが競合して、SKKでの変換ができなくなります。
 
@@ -117,7 +117,7 @@ llibra(2010/12/05 10:47:34 JST): Emacs 23.2、SKK 14.1.50、SLIME 2010-10-09で�
 
 llibra(2010/12/08 22:16:35 JST): 訂正。同環境でlisp-modeのバッファでやっぱりコンフリクトしている模様。
 
-# SLIMEのREPLを特定のパッケージに入った状態で起動する
+## SLIMEのREPLを特定のパッケージに入った状態で起動する
 
 SLIMEのREPLは、通常、common-lisp-user（cl-user）パッケージに入った状態で起動しますが、slime-connected-hookにフックを仕掛け、slime-repl-set-packageでパッケージを切り替えることで、好きなパッケージに入った状態で起動できます。
 
@@ -128,7 +128,7 @@ SLIMEのREPLは、通常、common-lisp-user（cl-user）パッケージに入っ
             (slime-repl-set-package ":foo")))
 ```
 
-# 起動する処理系を簡単に切り替えられるようにする
+## 起動する処理系を簡単に切り替えられるようにする
 
 SLIMEでは、事前に設定をしておくことで、起動する処理系を簡単に切り替えることができます。
 

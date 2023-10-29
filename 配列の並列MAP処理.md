@@ -19,7 +19,7 @@
 (aref *number-strings* 100)
 ;=>  "100"
 ```
-# lparallel
+## lparallel
 
 ```cl
 (setf lparallel:*kernel* (lparallel:make-kernel 2)) ;; ワーカーの数を設定
@@ -63,7 +63,7 @@ Intel(R) Core(TM)2 Duo CPU     P8600  @ 2.40GHz
  |------------------------------------------------------------|#
 ```
 
-# Xecto
+## Xecto
 ライブラリの導入方法 (今のところSBCLのみ対応)
 - https://github.com/pkhuong/Xecto
 

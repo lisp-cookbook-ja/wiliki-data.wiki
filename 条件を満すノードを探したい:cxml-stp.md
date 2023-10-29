@@ -1,12 +1,12 @@
 <!-- (ctime 1336640609 cuser nil mtime 1336640609 muser nil) -->
 このページでは、[[CLiki:plexippus-xpath]]を組み合せる例を紹介しています
 
-# ライブラリの導入方法
+## ライブラリの導入方法
 
 ```cl
 (ql:quickload :xpath)
 ```
-# 動作
+## 動作
 XML文章構築
 
 ```cl

@@ -45,7 +45,7 @@
 ;                            NIL)))"
 ```
 
-*** slime/swankでの応用
+### slime/swankでの応用
 swankでは、swank::*macroexpand-printer-bindings* で印字時に束縛する変数を指定できますのでこれを利用して"#:"が印字されない展開結果を表示するコマンドも作れるでしょう。
 
 ```cl

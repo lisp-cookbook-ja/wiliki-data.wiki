@@ -2,7 +2,7 @@
 Common LispにはEmacs Lispの様なwhileは存在しませんが、[loop](http://www.lispworks.com/reference/HyperSpec/Body/m_loop.htm)を使うか、必要ならば、簡単なマクロを書くことで実現できます。
 
 また、ユーティリティ系のライブラリにも良く含まれています。
-*** [loop](http://www.lispworks.com/reference/HyperSpec/Body/m_loop.htm)マクロで
+### [loop](http://www.lispworks.com/reference/HyperSpec/Body/m_loop.htm)マクロで
 
 ```cl
 (loop :while (not (zerop (random 10)))
@@ -10,7 +10,7 @@ Common LispにはEmacs Lispの様なwhileは存在しませんが、[loop](http:
 ;-> .....
 ;=> NIL
 ```
-*** 自作
+### 自作
 
 ```cl
 (defmacro while (test &body body)

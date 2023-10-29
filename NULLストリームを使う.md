@@ -3,7 +3,7 @@
 
 UNIXで言うところの/dev/nullのようなビットバケツ(ビットシンク)を実現するには、様々な方法があります。
 
-*** 自作する
+### 自作する
 
 自作の場合は、読み込みでEOFを返すのに[make-concatenated-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_con.htm)や、[make-string-input-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_s_1.htm)に""の引数を与えたもの、出力には[make-broadcast-stream](http://www.lispworks.com/reference/HyperSpec/Body/f_mk_bro.htm)を利用し作成することが多いようです。
 処理系に依存しませんので最も可搬性が高い方法になります。
@@ -30,7 +30,7 @@ UNIXで言うところの/dev/nullのようなビットバケツ(ビットシン
                      (make-broadcast-stream))
 ```
 
-*** 処理系備え付けを利用する
+### 処理系備え付けを利用する
 
 処理系によっては、ビットバケツを用意している場合があります。Allegro CLのexcl::*null-stream*等。
 
@@ -49,7 +49,7 @@ UNIXで言うところの/dev/nullのようなビットバケツ(ビットシン
         (read null-stream nil :eof))))
 ```
 
-*** UNIXの/dev/nullを利用する
+### UNIXの/dev/nullを利用する
 
 UNIX限定となりますが、下記のようなものを利用する場合もあるようです
 
@@ -58,8 +58,8 @@ UNIX限定となりますが、下記のようなものを利用する場合も�
         (open #p"/dev/null" :direction :output :if-exists :overwrite))
 ```
 
-*** ライブラリを利用する
+### ライブラリを利用する
 [[CLiki:KMRCL]]にはnull-output-streamがありますが、UNIXの/dev/nullを利用する実装になっています。
 
-# 議論
+## 議論
 

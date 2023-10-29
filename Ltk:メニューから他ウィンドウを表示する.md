@@ -7,7 +7,7 @@
 > (load "kpr-main.lisp")
 ```
 
-# kpr-main.lisp
+## kpr-main.lisp
 
 ```cl
 ;;; LTKのメニューから別のウィンドウを起動する
@@ -98,7 +98,7 @@
 (main)
 ```
 
-# calc.lisp
+## calc.lisp
 
 ```cl
 ;;; LTKでボタンを表示する
@@ -324,7 +324,7 @@
 
 ```
 
-# rgb.lisp
+## rgb.lisp
 
 ```cl
 ;;; pack後のオブジェクトに対するパラメータ設定(configure)

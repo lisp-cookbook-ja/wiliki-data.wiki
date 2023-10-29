@@ -11,7 +11,7 @@ QUOTEとFUNCTIONについてもう少し踏み込んだ説明をすると、
 
 関数を取り出す動作がひと手間増えるため#'fooの方が若干速くなることもありますが、大抵の場合、(funcall 'foo)と、(funcall #'foo)に違いはないでしょう。
 
-# 挙動に違いがでる場合
+## 挙動に違いがでる場合
 - [function](http://www.lispworks.com/reference/HyperSpec/Body/a_fn.htm)でないとローカル関数は呼べない
 
 

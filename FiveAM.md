@@ -89,7 +89,7 @@ NIL
 >
 ```
 
-# アサーション
+## アサーション
 
 以下のようなアサーションが定義されています。
 
@@ -125,7 +125,7 @@ NIL
 (5am:signals file-error (close (open #p"does-not-exist")))
 ```
 
-# コンパイルのタイミング
+## コンパイルのタイミング
 
 特に指定しない限り、テストの処理の本体は、テストを実行するときに初めてコンパイルされますが、テストを定義する時点でコンパイルしてしまうこともできます。ローカルな変数や関数を利用するときに便利です。
 
@@ -215,9 +215,9 @@ NIL
 
 引数が省略された場合、現在のスイートに属するテストが実行されます。
 
-# 対話的なインターフェイス
+## 対話的なインターフェイス
 
-*** デバッガとの連携
+### デバッガとの連携
 
 テストを実行するとき、標準ではテストが失敗したりテストコードでエラーが発生した場合でも、デバッガに入ることはありません。この動作を変えたい場合、[http://common-lisp.net/project/bese/docs/fiveam/api/variable_005FIT.BESE.FIVEAM_003A_003A_002ADEBUG-ON-FAILURE_002A.html 5am:*debug-on-failure*]と[http://common-lisp.net/project/bese/docs/fiveam/api/variable_005FIT.BESE.FIVEAM_003A_003A_002ADEBUG-ON-ERROR_002A.html 5am:*debug-on-error*]というスペシャル変数の値を変更します。
 
@@ -254,7 +254,7 @@ Restarts:
 
 なお、この機能を簡単に利用できるように、5am:*debug-on-error*と5am:*debug-on-failure*をtにした状態で5am:run!を呼ぶ5am:debug!という関数が定義されています。
 
-*** 再実行
+### 再実行
 
 直前三回分のテストの実行を、[http://common-lisp.net/project/bese/docs/fiveam/api/function_005FIT.BESE.FIVEAM_003A_003A_0021.html 5am:!]、[http://common-lisp.net/project/bese/docs/fiveam/api/function_005FIT.BESE.FIVEAM_003A_003A_0021_0021.html 5am:!!]、[http://common-lisp.net/project/bese/docs/fiveam/api/function_005FIT.BESE.FIVEAM_003A_003A_0021_0021_0021.html 5am:!!!]という関数で繰り返すことができます。5am:!が一番新しく、5am:!!!が一番古いものです。
 

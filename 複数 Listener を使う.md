@@ -20,7 +20,7 @@ P Bix Dis Sec   dSec Pri State    Process Name, Whostate, Arrest
 CL-USER(3):
 ```
 これは、M-x fi:common-lisp を実行した直後のプロセス状態です。Listener がひとつあります。
-# Listener 起動
+## Listener 起動
 - (fi:open-lisp-listener -1 "my-lisp-listener") を Emacs 上で elisp として評価します。(M-: または scratch バッファにて C-x C-e を実施するなど)
 - "*my-lisp-listener*" というバッファ名で REPL が現れます。これで完了です。
 - :processes でプロセス状態を確認してみます。
@@ -39,7 +39,7 @@ CL-USER(4):
 *my-lisp-listener* というプロセス名で Listener プロセスができています。
 - なお、fi:open-lisp-listener で起動したREPLのメジャーモードは、fi:inferior-common-lisp-mode ではなく、fi:lisp-listener-mode になります。
 
-# Listener 終了
+## Listener 終了
 - :processes にて終了したい Listener が紐付いているプロセスを確認します。上の例では、*my-lisp-listener* でした。
 - :kill でそのプロセスを終了します。
 
@@ -57,7 +57,7 @@ CL-USER(7):
 ちゃんと消えてますね。
 - :exit を実行すると、どの Listener で評価したかに関わらず、Lisp 自体が終了しますので要注意です。
 
-# 補足：lisp-listener-mode
+## 補足：lisp-listener-mode
 - fi:open-lisp-listener で開いたREPLのバッファは、fi:inferior-common-lisp-modeにはなりません。fi:lisp-listener-modeになります。
 - そのため、hook等の設定は、fi:inferior-common-lisp-modeのものは適用されません。
 - fi:lisp-listener-mode の hook に個別に設定してあげてもよいですが、次の構成関係に従って、メジャーモード間でhookの設定を共有するのが便利です。

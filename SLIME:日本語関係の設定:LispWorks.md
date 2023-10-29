@@ -7,7 +7,7 @@
 - [[CLiki:flexi-streams]]
 が必要です。
 
-*** 処理系側(SWANK側)の設定
+### 処理系側(SWANK側)の設定
 
 
 ```cl
@@ -15,16 +15,16 @@
 (setq STREAM::*DEFAULT-EXTERNAL-FORMAT* '(:utf-8 :eol-style :lf))
 ```
 
-*** SLIME側の設定
+### SLIME側の設定
 
 ```cl
 (setq slime-net-coding-system 'utf-8-unix)
 ```
 
-*** 注意点
+### 注意点
 LispWorksの試用版では、Emacs内から起動できないので、SWANKを別起動して、slime-connectで接続する利用形態になります。
 
-# 参考
+## 参考
 - [http://common-lisp.net/pipermail/slime-devel/2008-September/015580.html slime-devel:UTF-8 support for slime in Lispworks back end]
 
 
