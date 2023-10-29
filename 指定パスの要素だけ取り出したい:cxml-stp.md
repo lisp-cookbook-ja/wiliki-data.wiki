@@ -1,5 +1,6 @@
 <!-- (ctime 1336734222 cuser nil mtime 1336734222 muser nil) -->
-このページでは、[[CLiki:plexippus-xpath]]を組み合せる例を紹介しています~%
+このページでは、[[CLiki:plexippus-xpath]]を組み合せる例を紹介しています
+
 # ライブラリの導入方法
 
 ```cl

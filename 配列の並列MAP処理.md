@@ -1,6 +1,8 @@
 <!-- (ctime 1337153593 cuser nil mtime 1338671463 muser nil) -->
-一つの配列を複数のタスクに分けてMAP処理する例です。~%
-下記の例では、[[CLiki:lparallel]]、[[CLiki:Xecto]] を利用しています。~%
+一つの配列を複数のタスクに分けてMAP処理する例です。
+
+下記の例では、[[CLiki:lparallel]]、[[CLiki:Xecto]] を利用しています。
+
 
 
 ```cl

@@ -1,10 +1,13 @@
 <!-- (ctime 1338947371 cuser nil mtime 1338952560 muser nil) -->
-最適化とは、一般的なものを限定化することにより特定の局面での効率を上げることですが、CLの場合、最適化で調整できるパラメータは最も一般的な設定がデフォルトになっていることが殆どです。~%
+最適化とは、一般的なものを限定化することにより特定の局面での効率を上げることですが、CLの場合、最適化で調整できるパラメータは最も一般的な設定がデフォルトになっていることが殆どです。
+
 これらの項目を制限したり、特定化することによって最適化します。
 
 # リストかベクタか
-[sequence](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)には主なところでは、[list](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)、[vector](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)、[string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)があります。リストは要素にアクセスするのに最悪の場合O(n)(nはリストの長さ)のコストがかかりますが、ベクタは、長さによらずO(1)です。~%
-ランダムアクセスや要素をシャッフルするような場合は、劇的にパフォーマンスが違ってきますが、配列を使うべきところにリストを使ってしまうのは、lispプログラマの古典的な問題として知られています。~%
+[sequence](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)には主なところでは、[list](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)、[vector](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)、[string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)があります。リストは要素にアクセスするのに最悪の場合O(n)(nはリストの長さ)のコストがかかりますが、ベクタは、長さによらずO(1)です。
+
+ランダムアクセスや要素をシャッフルするような場合は、劇的にパフォーマンスが違ってきますが、配列を使うべきところにリストを使ってしまうのは、lispプログラマの古典的な問題として知られています。
+
 - [http://www.kt.rim.or.jp/~hisashim/gabriel/WIB.ja.html 2.2 良いLispプログラミングは難しい]
 
 ||     ||要素の型指定||サイズの動的な変更||ランダムアクセス||シーケンシャルアクセス||任意の場所への要素の挿入||
@@ -16,15 +19,18 @@
 # 処理速度の向上(主にアクセサとの連携で)
 # データ容量の縮小
 
-配列のデータのサイズは、(+ 基本データ領域のサイズ (* 長さ 要素が確保するビット))となります。~%
+配列のデータのサイズは、(+ 基本データ領域のサイズ (* 長さ 要素が確保するビット))となります。
+
 
 ベクタの型の最適化において特定化するポイントは主に下記の通りです
 # フィルポインタを付けない
 # 伸縮可能にしない
 # 要素の型をできるだけ限定する
 
-[string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)は、文字を要素とする特化した[vector](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)で、他に要素が0か1に特化した[bit-vector](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)があります。~%
-デフォルトで用意されている要素の型が限定されたベクタの型には下記のようなものがあります~%
+[string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)は、文字を要素とする特化した[vector](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)で、他に要素が0か1に特化した[bit-vector](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)があります。
+
+デフォルトで用意されている要素の型が限定されたベクタの型には下記のようなものがあります
+
 ||型||フィルポインタ||伸縮可能||要素の型の限定||displacedか||専用のアクセサ||
 ||t(=指定していない)||あっても良い||あっても良い||T(されていない)||そうでも良い||なし(elt)||
 ||vector||あっても良い||あっても良い||T(されていない)||そうでも良い||aref||

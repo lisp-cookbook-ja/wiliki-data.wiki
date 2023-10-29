@@ -1,12 +1,17 @@
 <!-- (ctime 1336366186 cuser nil mtime 1336392187 muser nil) -->
-Common Lispのシークエンスを扱う関数には:keyに関数を指定することで、読み出し方法を指定することが可能なことがあります。~%
-:keyを活用すれば、オブジェクトのスロットの値によってソートする等のことが可能です。~%
-また、標準以外のライブラリなどでも、この規約に沿ったものが多くあります。~%
-:key が利用できるCL標準の関数は下記の通りです~%
+Common Lispのシークエンスを扱う関数には:keyに関数を指定することで、読み出し方法を指定することが可能なことがあります。
+
+:keyを活用すれば、オブジェクトのスロットの値によってソートする等のことが可能です。
+
+また、標準以外のライブラリなどでも、この規約に沿ったものが多くあります。
+
+:key が利用できるCL標準の関数は下記の通りです
+
 [adjoin](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [assoc](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [assoc-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [assoc-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [find](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [find-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [find-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [intersection](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [member](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [member-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [member-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [merge](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [nintersection](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [nset-difference](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [nset-exclusive-or](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [nsublis](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [nsubst](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [nsubst-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [nsubst-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [nunion](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [position](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [position-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [position-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [pushnew](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [rassoc](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [rassoc-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [rassoc-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [set-difference](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [set-exclusive-or](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [sort](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [stable-sort](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [sublis](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [subsetp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [subst](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [subst-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [subst-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm), [union](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 
 # コード例
-下記の例では、オブジェクトのプロパティを:keyで拾うことにより、抽出、ソート、グループ化をしています。~%
+下記の例では、オブジェクトのプロパティを:keyで拾うことにより、抽出、ソート、グループ化をしています。
+
 (ユーザー定義の関数の例として、com.informatimago.common-lisp.list:equivalence-classesを利用しています。)
 
 ```cl

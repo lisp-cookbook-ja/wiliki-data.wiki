@@ -1,6 +1,8 @@
 <!-- (ctime 1620086931 cuser nil mtime 1620086931 muser nil) -->
-CAPIはLispWorksのマルチプラットフォームなGUIツールキットです。~%
-LispWorksの開発環境自体がCAPIで構成されています。~%
+CAPIはLispWorksのマルチプラットフォームなGUIツールキットです。
+
+LispWorksの開発環境自体がCAPIで構成されています。
+
 商用の処理系ですが、マルチプラットフォームなGUIアプリを作成し、配布する際などには選択の候補になるでしょう。
 
 ;;- [[Ltk:新規にウィンドウを表示する]]
