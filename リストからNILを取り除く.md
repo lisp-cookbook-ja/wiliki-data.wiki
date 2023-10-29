@@ -1,5 +1,5 @@
 <!-- (ctime 1337645974 cuser nil mtime 1337646000 muser nil) -->
-[[$$hs remove]]を使うのが直感的かと思いますが、[[$$hs mapcan]] を使うという方法もあります。
+[remove](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)を使うのが直感的かと思いますが、[mapcan](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) を使うという方法もあります。
 
 
 ```cl

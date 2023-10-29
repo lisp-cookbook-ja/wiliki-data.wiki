@@ -1,7 +1,7 @@
 <!-- (ctime 1385900140 cuser nil mtime 1385983090 muser nil) -->
 大きな展開結果のマクロをデバッグする場合、展開結果の全体や一部を直接実行したいことがあります。~%
-しかし、展開結果に[[$$hs gensym]]が混っていると色々と厄介です。~%
-この様な場合、[[$$hs *print-gensym*]]を[[$$hs nil]]にすることにより結果から[[$$hs gensym]]の#:を取り除くことが可能です。~%
+しかし、展開結果に[gensym](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)が混っていると色々と厄介です。~%
+この様な場合、[*print-gensym*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)を[nil](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)にすることにより結果から[gensym](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)の#:を取り除くことが可能です。~%
 (ただし、シンボルそのものを置き換えるわけではなく、印字表現を得るのみです)
 
 
@@ -22,7 +22,7 @@
 ;                            NIL)))"
 ```
 
-- [[$$hs *print-gensym*]]をnilにすれば、#:が印字されない
+- [*print-gensym*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)をnilにすれば、#:が印字されない
 
 
 ```cl

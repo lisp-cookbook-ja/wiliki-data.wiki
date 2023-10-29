@@ -1,5 +1,5 @@
 <!-- (ctime 1336652312 cuser nil mtime 1336652313 muser nil) -->
-抜き出した結果に、[[$$hs sort]]のkeyにstp:string-value 等を渡したものをかければソートできるでしょう~%
+抜き出した結果に、[sort](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)のkeyにstp:string-value 等を渡したものをかければソートできるでしょう~%
 ライブラリの導入方法
 
 ```cl

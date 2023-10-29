@@ -1,7 +1,7 @@
 <!-- (ctime 1507662958 cuser nil mtime 1507662958 muser nil) -->
 [[$$tag リスト]]
 
-[[$$hs and]] マクロや [[$$hs or]] マクロは引数の一部を評価した段階で値が確定する場合、それ以降の引数の評価を打ち切ります。例えば [[$$hs and]] マクロで最初の引数が偽だった場合、それ以降の引数の値に関わらず結果は偽となるので、そこで評価が打ち切られます。
+[and](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) マクロや [or](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) マクロは引数の一部を評価した段階で値が確定する場合、それ以降の引数の評価を打ち切ります。例えば [and](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) マクロで最初の引数が偽だった場合、それ以降の引数の値に関わらず結果は偽となるので、そこで評価が打ち切られます。
 
 
 ```cl
@@ -9,7 +9,7 @@
 (and nil nil t)
 ```
 
-[[$$hs and]] / [[$$hs or]] はマクロであるので、 [[$$hs apply]] を使ってリストに対して適用することはできません。
+[and](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) / [or](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) はマクロであるので、 [apply](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) を使ってリストに対して適用することはできません。
 
 
 ```cl
@@ -17,7 +17,7 @@
 (apply #'and '(nil nil t))
 ```
 
-リストなどのシーケンスに対する and / or を取るには、 [[$$hs every]]、[[$$hs some]]、[[$$hs notevery]]、[[$$hs notany]] などを使う方法があります。
+リストなどのシーケンスに対する and / or を取るには、 [every](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)、[some](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)、[notevery](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)、[notany](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) などを使う方法があります。
 
 ```cl
 ; (or nil nil t) に相当

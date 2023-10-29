@@ -5,7 +5,7 @@ UNIXで言うところの/dev/nullのようなビットバケツ(ビットシン
 
 *** 自作する
 
-自作の場合は、読み込みでEOFを返すのに[[$$hs make-concatenated-stream]]や、[[$$hs make-string-input-stream]]に""の引数を与えたもの、出力には[[$$hs make-broadcast-stream]]を利用し作成することが多いようです。
+自作の場合は、読み込みでEOFを返すのに[make-concatenated-stream](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)や、[make-string-input-stream](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)に""の引数を与えたもの、出力には[make-broadcast-stream](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)を利用し作成することが多いようです。
 処理系に依存しませんので最も可搬性が高い方法になります。
 
 ```cl

@@ -3,7 +3,7 @@
 これらの項目を制限したり、特定化することによって最適化します。
 
 # リストかベクタか
-[[$$hs sequence]]には主なところでは、[[$$hs list]]、[[$$hs vector]]、[[$$hs string]]があります。リストは要素にアクセスするのに最悪の場合O(n)(nはリストの長さ)のコストがかかりますが、ベクタは、長さによらずO(1)です。~%
+[sequence](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)には主なところでは、[list](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)、[vector](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)、[string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)があります。リストは要素にアクセスするのに最悪の場合O(n)(nはリストの長さ)のコストがかかりますが、ベクタは、長さによらずO(1)です。~%
 ランダムアクセスや要素をシャッフルするような場合は、劇的にパフォーマンスが違ってきますが、配列を使うべきところにリストを使ってしまうのは、lispプログラマの古典的な問題として知られています。~%
 - [http://www.kt.rim.or.jp/~hisashim/gabriel/WIB.ja.html 2.2 良いLispプログラミングは難しい]
 
@@ -23,7 +23,7 @@
 # 伸縮可能にしない
 # 要素の型をできるだけ限定する
 
-[[$$hs string]]は、文字を要素とする特化した[[$$hs vector]]で、他に要素が0か1に特化した[[$$hs bit-vector]]があります。~%
+[string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)は、文字を要素とする特化した[vector](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)で、他に要素が0か1に特化した[bit-vector](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)があります。~%
 デフォルトで用意されている要素の型が限定されたベクタの型には下記のようなものがあります~%
 ||型||フィルポインタ||伸縮可能||要素の型の限定||displacedか||専用のアクセサ||
 ||t(=指定していない)||あっても良い||あっても良い||T(されていない)||そうでも良い||なし(elt)||

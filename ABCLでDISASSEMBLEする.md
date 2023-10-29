@@ -3,7 +3,7 @@
 
 # ABCLでDISASSEMBLEする
 
-ABCLは [[$$hs disassemble]] に外部コマンドのjadを利用しますのでjadを導入すれば結果が表示されます。
+ABCLは [disassemble](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm) に外部コマンドのjadを利用しますのでjadを導入すれば結果が表示されます。
 
 - [http://en.wikipedia.org/wiki/JAD_%28JAva_Decompiler%29 jad]
 

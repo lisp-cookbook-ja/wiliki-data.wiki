@@ -40,9 +40,9 @@ Specify Common Lisp indentation style:
 :basic:
 すべてのオプションをデフォルトに設定するスタイル。
 :classic:
-1995年当時のcl-indent.elをエミュレートするスタイル。[[$$hs if]]のthen部とelse部のインデントがスペース2個分になり、[[$$hs case]]の各clauseのbody部がkey部よりスペース2個分深くインデントされる。
+1995年当時のcl-indent.elをエミュレートするスタイル。[if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)のthen部とelse部のインデントがスペース2個分になり、[case](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)の各clauseのbody部がkey部よりスペース2個分深くインデントされる。
 :modern:
-汎用的なスタイル。[[$$hs glossary/lambda_list ラムダリスト]]のキーワードとキーワードパラメータを揃え、[[$$hs loop]]のsubclauseのインデントをしない。
+汎用的なスタイル。[glossary/lambda_list ラムダリスト](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)のキーワードとキーワードパラメータを揃え、[loop](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)のsubclauseのインデントをしない。
 :sbcl:
 [[Steel Bank Common Lisp]]のソースコードで使われているスタイル。modernスタイルをベースに、SBCL固有の構文への対応、タブによるインデントの禁止、78桁での折り返し、whitespace-modeによるタブと連続するスペースの可視化をする。
 

@@ -10,919 +10,919 @@ ANSI Common Lisp標準で利用されるキーワードシンボル一覧です
 ----
 
 - :abort
-   - [[$$hs close]]
+   - [close](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :absolute
    - Pathname Components
 - :accessor
-   - [[$$hs defclass]]
-   - [[$$hs define-condition]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :adjustable
-   - [[$$hs make-array]]
+   - [make-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :after
-   - [[$$hs defmethod]]
+   - [defmethod](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :allocation
-   - [[$$hs defclass]]
-   - [[$$hs define-condition]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :allow-other-keys
    - Lambda list
 - :ansi-cl
-   - [[$$hs *features*]]
+   - [*features*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :append
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :argument-precedence-order
-   - [[$$hs defgeneric]]
-   - [[$$hs ensure-generic-function]]
+   - [defgeneric](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [ensure-generic-function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :arguments
-   - [[$$hs define-method-combination]]
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :around
-   - [[$$hs define-method-combination]]
-   - [[$$hs defmethod]]
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [defmethod](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :array
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :back
-   - [[$$hs merge-pathnames]]
+   - [merge-pathnames](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :base
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :before
-   - [[$$hs defmethod]]
+   - [defmethod](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :block
-   - [[$$hs pprint-indent]]
+   - [pprint-indent](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :capitalize
-   - [[$$hs *print-case*]]
+   - [*print-case*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :case
-   - [[$$hs make-pathname]]
-   - [[$$hs pathname-device]]
-   - [[$$hs pathname-directory]]
-   - [[$$hs pathname-host]]
-   - [[$$hs pathname-name]]
-   - [[$$hs pathname-type]]
-   - [[$$hs pathname-version]]
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-device](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-directory](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-host](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-name](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-type](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-version](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
    - Pathname Components
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :class
-   - [[$$hs defclass]]
-   - [[$$hs define-condition]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :cltl1
-   - [[$$hs *features*]]
+   - [*features*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :cltl2
-   - [[$$hs *features*]]
+   - [*features*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :common
-   - [[$$hs make-pathname]]
-   - [[$$hs pathname-device]]
-   - [[$$hs pathname-directory]]
-   - [[$$hs pathname-host]]
-   - [[$$hs pathname-name]]
-   - [[$$hs pathname-type]]
-   - [[$$hs pathname-version]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-device](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-directory](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-host](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-name](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-type](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-version](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :common-lisp
-   - [[$$hs *features*]]
+   - [*features*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :compile-toplevel
-   - [[$$hs eval-when]]
+   - [eval-when](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :conc-name
-   - [[$$hs defstruct]]
+   - [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :constructor
-   - [[$$hs defstruct]]
+   - [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :copier
-   - [[$$hs copy-structure]]
-   - [[$$hs defstruct]]
+   - [copy-structure](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :count
-   - [[$$hs delete]]
-   - [[$$hs delete-if]]
-   - [[$$hs delete-if-not]]
-   - [[$$hs nsubstitute]]
-   - [[$$hs nsubstitute-if]]
-   - [[$$hs nsubstitute-if-not]]
-   - [[$$hs remove]]
-   - [[$$hs remove-if]]
-   - [[$$hs remove-if-not]]
-   - [[$$hs substitute]]
-   - [[$$hs substitute-if]]
-   - [[$$hs substitute-if-not]]
+   - [delete](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :create
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :current
-   - [[$$hs pprint-indent]]
+   - [pprint-indent](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :declare
-   - [[$$hs ensure-generic-function]]
+   - [ensure-generic-function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :default
-   - [[$$hs broadcast-stream]]
-   - [[$$hs compile-file]]
-   - [[$$hs load]]
-   - [[$$hs open]]
-   - [[$$hs room]]
+   - [broadcast-stream](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [compile-file](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [load](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [room](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :default-initargs
-   - [[$$hs defclass]]
-   - [[$$hs define-condition]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :defaults
-   - [[$$hs make-pathname]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :description
-   - [[$$hs define-method-combination]]
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :device
-   - [[$$hs make-pathname]]
-   - [[$$hs wild-pathname-p]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [wild-pathname-p](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :direction
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :directory
-   - [[$$hs make-pathname]]
-   - [[$$hs wild-pathname-p]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [wild-pathname-p](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :displaced-index-offset
-   - [[$$hs adjust-array]]
-   - [[$$hs array-displacement]]
-   - [[$$hs make-array]]
+   - [adjust-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [array-displacement](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :displaced-to
-   - [[$$hs adjust-array]]
-   - [[$$hs array-displacement]]
-   - [[$$hs make-array]]
+   - [adjust-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [array-displacement](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :documentation
-   - [[$$hs defclass]]
-   - [[$$hs defgeneric]]
-   - [[$$hs define-condition]]
-   - [[$$hs define-method-combination]]
-   - [[$$hs defpackage]]
-   - [[$$hs ensure-generic-function]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [defgeneric](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [defpackage](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [ensure-generic-function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :downcase
-   - [[$$hs *print-case*]]
-   - [[$$hs readtable-case]]
+   - [*print-case*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [readtable-case](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :draft-ansi-cl
-   - [[$$hs *features*]]
+   - [*features*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :draft-ansi-cl-2
-   - [[$$hs *features*]]
+   - [*features*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :element-type
-   - [[$$hs adjust-array]]
-   - [[$$hs make-array]]
-   - [[$$hs make-string]]
-   - [[$$hs make-string-output-stream]]
-   - [[$$hs open]]
-   - [[$$hs with-output-to-string]]
+   - [adjust-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-string-output-stream](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [with-output-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :end
-   - [[$$hs count]]
-   - [[$$hs count-if]]
-   - [[$$hs count-if-not]]
-   - [[$$hs delete]]
-   - [[$$hs delete-duplicates]]
-   - [[$$hs delete-if]]
-   - [[$$hs delete-if-not]]
-   - [[$$hs fill]]
-   - [[$$hs find]]
-   - [[$$hs find-if]]
-   - [[$$hs find-if-not]]
-   - [[$$hs nstring-capitalize]]
-   - [[$$hs nstring-downcase]]
-   - [[$$hs nstring-upcase]]
-   - [[$$hs nsubstitute]]
-   - [[$$hs nsubstitute-if]]
-   - [[$$hs nsubstitute-if-not]]
-   - [[$$hs parse-integer]]
-   - [[$$hs parse-namestring]]
-   - [[$$hs position]]
-   - [[$$hs position-if]]
-   - [[$$hs position-if-not]]
-   - [[$$hs read-from-string]]
-   - [[$$hs read-sequence]]
-   - [[$$hs reduce]]
-   - [[$$hs remove]]
-   - [[$$hs remove-duplicates]]
-   - [[$$hs remove-if]]
-   - [[$$hs remove-if-not]]
-   - [[$$hs string-capitalize]]
-   - [[$$hs string-downcase]]
-   - [[$$hs string-upcase]]
-   - [[$$hs substitute]]
-   - [[$$hs substitute-if]]
-   - [[$$hs substitute-if-not]]
-   - [[$$hs with-input-from-string]]
-   - [[$$hs write-line]]
-   - [[$$hs write-sequence]]
-   - [[$$hs write-string]]
+   - [count](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [fill](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nstring-capitalize](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nstring-downcase](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nstring-upcase](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [parse-integer](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [parse-namestring](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [read-from-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [read-sequence](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [reduce](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-capitalize](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-downcase](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-upcase](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [with-input-from-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-line](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-sequence](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :end1
-   - [[$$hs mismatch]]
-   - [[$$hs replace]]
-   - [[$$hs search]]
-   - [[$$hs string-equal]]
-   - [[$$hs string-greaterp]]
-   - [[$$hs string-lessp]]
-   - [[$$hs string-not-equal]]
-   - [[$$hs string-not-greaterp]]
-   - [[$$hs string-not-lessp]]
-   - [[$$hs string/=]]
-   - [[$$hs string<]]
-   - [[$$hs string<=]]
-   - [[$$hs string=]]
-   - [[$$hs string>]]
-   - [[$$hs string>=]]
+   - [mismatch](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [replace](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [search](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-equal](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-lessp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-equal](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-lessp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string/=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string<](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string<=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string>](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string>=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :end2
-   - [[$$hs mismatch]]
-   - [[$$hs replace]]
-   - [[$$hs search]]
-   - [[$$hs string-equal]]
-   - [[$$hs string-greaterp]]
-   - [[$$hs string-lessp]]
-   - [[$$hs string-not-equal]]
-   - [[$$hs string-not-greaterp]]
-   - [[$$hs string-not-lessp]]
-   - [[$$hs string/=]]
-   - [[$$hs string<]]
-   - [[$$hs string<=]]
-   - [[$$hs string=]]
-   - [[$$hs string>]]
-   - [[$$hs string>=]]
+   - [mismatch](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [replace](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [search](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-equal](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-lessp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-equal](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-lessp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string/=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string<](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string<=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string>](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string>=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :environment
-   - [[$$hs ensure-generic-function]]
-   - [[$$hs make-load-form-saving-slots]]
+   - [ensure-generic-function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-load-form-saving-slots](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :error
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :escape
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :execute
-   - [[$$hs eval-when]]
+   - [eval-when](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :expected-type
-   - [[$$hs type-error]]
+   - [type-error](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :export
-   - [[$$hs defpackage]]
+   - [defpackage](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :external
-   - [[$$hs find-symbol]]
-   - [[$$hs intern]]
-   - [[$$hs with-package-iterator]]
+   - [find-symbol](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [intern](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [with-package-iterator](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :external-format
-   - [[$$hs compile-file]]
-   - [[$$hs load]]
-   - [[$$hs open]]
-   - [[$$hs stream-external-format]]
+   - [compile-file](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [load](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [stream-external-format](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :fill
-   - [[$$hs pprint-newline]]
+   - [pprint-newline](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :fill-pointer
-   - [[$$hs adjust-array]]
-   - [[$$hs make-array]]
+   - [adjust-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :format-arguments
-   - [[$$hs simple-condition]]
+   - [simple-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :from-end
-   - [[$$hs count]]
-   - [[$$hs count-if]]
-   - [[$$hs count-if-not]]
-   - [[$$hs delete]]
-   - [[$$hs delete-duplicates]]
-   - [[$$hs delete-if]]
-   - [[$$hs delete-if-not]]
-   - [[$$hs find]]
-   - [[$$hs find-if]]
-   - [[$$hs find-if-not]]
-   - [[$$hs mismatch]]
-   - [[$$hs nsubstitute]]
-   - [[$$hs nsubstitute-if]]
-   - [[$$hs nsubstitute-if-not]]
-   - [[$$hs position]]
-   - [[$$hs position-if]]
-   - [[$$hs position-if-not]]
-   - [[$$hs reduce]]
-   - [[$$hs remove]]
-   - [[$$hs remove-duplicates]]
-   - [[$$hs remove-if]]
-   - [[$$hs remove-if-not]]
-   - [[$$hs search]]
-   - [[$$hs substitute]]
-   - [[$$hs substitute-if]]
-   - [[$$hs substitute-if-not]]
+   - [count](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [mismatch](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [reduce](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [search](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :generic-function
-   - [[$$hs define-method-combination]]
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :generic-function-class
-   - [[$$hs defgeneric]]
-   - [[$$hs ensure-generic-function]]
+   - [defgeneric](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [ensure-generic-function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :gensym
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :host
-   - [[$$hs make-pathname]]
-   - [[$$hs wild-pathname-p]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [wild-pathname-p](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :identity
-   - [[$$hs print-unreadable-object]]
+   - [print-unreadable-object](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :identity-with-one-argument
-   - [[$$hs define-method-combination]]
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :ieee-floating-point
-   - [[$$hs *features*]]
+   - [*features*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :if-does-not-exist
-   - [[$$hs load]]
-   - [[$$hs open]]
+   - [load](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :if-exists
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :import-from
-   - [[$$hs defpackage]]
+   - [defpackage](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :include
-   - [[$$hs defstruct]]
+   - [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :index
-   - [[$$hs with-input-from-string]]
+   - [with-input-from-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :inherited
-   - [[$$hs find-symbol]]
-   - [[$$hs intern]]
-   - [[$$hs with-package-iterator]]
+   - [find-symbol](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [intern](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [with-package-iterator](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :init-form
-   - [[$$hs defclass]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :initarg
-   - [[$$hs defclass]]
-   - [[$$hs define-condition]]
-   - [[$$hs reinitialize-instance]]
-   - [[$$hs shared-initialize]]
-   - [[$$hs update-instance-for-different-class]]
-   - [[$$hs update-instance-for-redefined-class]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [reinitialize-instance](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [shared-initialize](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [update-instance-for-different-class](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [update-instance-for-redefined-class](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :initform
-   - [[$$hs defclass]]
-   - [[$$hs define-condition]]
-   - [[$$hs initialize-instance]]
-   - [[$$hs shared-initialize]]
-   - [[$$hs slot-unbound]]
-   - [[$$hs update-instance-for-different-class]]
-   - [[$$hs update-instance-for-redefined-class]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [initialize-instance](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [shared-initialize](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [slot-unbound](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [update-instance-for-different-class](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [update-instance-for-redefined-class](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :initial-contents
-   - [[$$hs adjust-array]]
-   - [[$$hs make-array]]
+   - [adjust-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :initial-element
-   - [[$$hs adjust-array]]
-   - [[$$hs make-array]]
-   - [[$$hs make-list]]
-   - [[$$hs make-sequence]]
-   - [[$$hs make-string]]
+   - [adjust-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-array](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-list](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-sequence](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :initial-offset
-   - [[$$hs defstruct]]
+   - [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :initial-value
-   - [[$$hs reduce]]
+   - [reduce](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :input
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :installed
    - Pathname Components
 - :instance
-   - [[$$hs defclass]]
-   - [[$$hs define-condition]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :interactive
-   - [[$$hs invoke-restart-interactively]]
-   - [[$$hs restart-case]]
+   - [invoke-restart-interactively](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [restart-case](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :interactive-function
-   - [[$$hs invoke-restart-interactively]]
-   - [[$$hs restart-bind]]
+   - [invoke-restart-interactively](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [restart-bind](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :intern
-   - [[$$hs defpackage]]
+   - [defpackage](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :internal
-   - [[$$hs find-symbol]]
-   - [[$$hs intern]]
-   - [[$$hs with-package-iterator]]
+   - [find-symbol](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [intern](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [with-package-iterator](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :invert
-   - [[$$hs *print-case*]]
-   - [[$$hs readtable-case]]
+   - [*print-case*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [readtable-case](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :io
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :junk-allowed
-   - [[$$hs parse-integer]]
-   - [[$$hs parse-namestring]]
+   - [parse-integer](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [parse-namestring](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :key
-   - [[$$hs adjoin]]
-   - [[$$hs assoc]]
-   - [[$$hs assoc-if]]
-   - [[$$hs assoc-if-not]]
-   - [[$$hs count]]
-   - [[$$hs count-if]]
-   - [[$$hs count-if-not]]
-   - [[$$hs delete]]
-   - [[$$hs delete-duplicates]]
-   - [[$$hs delete-if]]
-   - [[$$hs delete-if-not]]
-   - [[$$hs find]]
-   - [[$$hs find-if]]
-   - [[$$hs find-if-not]]
-   - [[$$hs intersection]]
-   - [[$$hs member]]
-   - [[$$hs member-if]]
-   - [[$$hs member-if-not]]
-   - [[$$hs merge]]
-   - [[$$hs mismatch]]
-   - [[$$hs nintersection]]
-   - [[$$hs nset-difference]]
-   - [[$$hs nset-exclusive-or]]
-   - [[$$hs nsublis]]
-   - [[$$hs nsubst]]
-   - [[$$hs nsubst-if]]
-   - [[$$hs nsubst-if-not]]
-   - [[$$hs nsubstitute]]
-   - [[$$hs nsubstitute-if]]
-   - [[$$hs nsubstitute-if-not]]
-   - [[$$hs nunion]]
-   - [[$$hs position]]
-   - [[$$hs position-if]]
-   - [[$$hs position-if-not]]
-   - [[$$hs pushnew]]
-   - [[$$hs rassoc]]
-   - [[$$hs rassoc-if]]
-   - [[$$hs rassoc-if-not]]
-   - [[$$hs reduce]]
-   - [[$$hs remove]]
-   - [[$$hs remove-duplicates]]
-   - [[$$hs remove-if]]
-   - [[$$hs remove-if-not]]
-   - [[$$hs search]]
-   - [[$$hs set-difference]]
-   - [[$$hs set-exclusive-or]]
-   - [[$$hs sort]]
-   - [[$$hs stable-sort]]
-   - [[$$hs sublis]]
-   - [[$$hs subsetp]]
-   - [[$$hs subst]]
-   - [[$$hs subst-if]]
-   - [[$$hs subst-if-not]]
-   - [[$$hs substitute]]
-   - [[$$hs substitute-if]]
-   - [[$$hs substitute-if-not]]
-   - [[$$hs union]]
+   - [adjoin](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [assoc](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [assoc-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [assoc-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [intersection](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [member](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [member-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [member-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [merge](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [mismatch](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nintersection](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nset-difference](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nset-exclusive-or](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsublis](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubst](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubst-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubst-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nunion](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pushnew](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [rassoc](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [rassoc-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [rassoc-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [reduce](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [search](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [set-difference](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [set-exclusive-or](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [sort](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [stable-sort](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [sublis](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subsetp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subst](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subst-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subst-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [union](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :lambda-list
-   - [[$$hs ensure-generic-function]]
+   - [ensure-generic-function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :length
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :level
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :line
-   - [[$$hs pprint-tab]]
+   - [pprint-tab](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :line-relative
-   - [[$$hs pprint-tab]]
+   - [pprint-tab](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :linear
-   - [[$$hs pprint-newline]]
+   - [pprint-newline](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :lines
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :load-toplevel
-   - [[$$hs eval-when]]
+   - [eval-when](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :local
-   - [[$$hs make-pathname]]
-   - [[$$hs pathname-device]]
-   - [[$$hs pathname-directory]]
-   - [[$$hs pathname-host]]
-   - [[$$hs pathname-name]]
-   - [[$$hs pathname-type]]
-   - [[$$hs pathname-version]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-device](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-directory](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-host](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-name](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-type](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-version](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
    - Pathname Components
 - :mandatory
-   - [[$$hs pprint-newline]]
+   - [pprint-newline](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :metaclass
-   - [[$$hs defclass]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :method
-   - [[$$hs defgeneric]]
+   - [defgeneric](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :method-class
-   - [[$$hs defgeneric]]
-   - [[$$hs ensure-generic-function]]
+   - [defgeneric](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [ensure-generic-function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :method-combination
-   - [[$$hs defgeneric]]
-   - [[$$hs define-method-combination]]
-   - [[$$hs ensure-generic-function]]
+   - [defgeneric](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [ensure-generic-function](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :miser
-   - [[$$hs pprint-newline]]
+   - [pprint-newline](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :miser-width
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :most-specific-first
-   - [[$$hs defgeneric]]
-   - [[$$hs define-method-combination]]
+   - [defgeneric](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :most-specific-last
-   - [[$$hs defgeneric]]
-   - [[$$hs define-method-combination]]
+   - [defgeneric](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :name
-   - [[$$hs make-pathname]]
-   - [[$$hs wild-pathname-p]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [wild-pathname-p](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :named
-   - [[$$hs defstruct]]
+   - [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :new-version
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :newest
-   - [[$$hs merge-pathnames]]
-   - [[$$hs open]]
+   - [merge-pathnames](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
    - Pathname Components
 - :nicknames
-   - [[$$hs defpackage]]
-   - [[$$hs make-package]]
+   - [defpackage](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-package](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :no-error
-   - [[$$hs handler-case]]
+   - [handler-case](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :oldest
    - Pathname Components
 - :operands
-   - [[$$hs arithmetic-error]]
+   - [arithmetic-error](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :operator
-   - [[$$hs define-method-combination]]
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :order
-   - [[$$hs define-method-combination]]
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :output
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :output-file
-   - [[$$hs compile-file]]
-   - [[$$hs compile-file-pathname]]
+   - [compile-file](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [compile-file-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :override
-   - [[$$hs with-compilation-unit]]
+   - [with-compilation-unit](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :overwrite
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :per-line-prefix
-   - [[$$hs pprint-logical-block]]
+   - [pprint-logical-block](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :pprint-dispatch
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :pre-line-prefix
-   - [[$$hs pprint-logical-block]]
+   - [pprint-logical-block](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :predicate
-   - [[$$hs defstruct]]
+   - [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :prefix
-   - [[$$hs pprint-logical-block]]
+   - [pprint-logical-block](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :preserve
-   - [[$$hs *print-case*]]
-   - [[$$hs readtable-case]]
+   - [*print-case*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [readtable-case](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :preserve-whitespace
-   - [[$$hs read-from-string]]
+   - [read-from-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :pretty
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :previous
    - Pathname Components
 - :print
-   - [[$$hs *compile-print*]]
-   - [[$$hs *compile-verbose*]]
-   - [[$$hs *load-print*]]
-   - [[$$hs *load-verbose*]]
-   - [[$$hs compile-file]]
-   - [[$$hs load]]
+   - [*compile-print*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [*compile-verbose*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [*load-print*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [*load-verbose*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [compile-file](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [load](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :print-function
-   - [[$$hs defstruct]]
+   - [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :print-object
-   - [[$$hs defstruct]]
+   - [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :probe
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :radix
-   - [[$$hs parse-integer]]
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [parse-integer](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :read-only
-   - [[$$hs defstruct]]
+   - [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :readably
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :reader
-   - [[$$hs defclass]]
-   - [[$$hs define-condition]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :rehash-size
-   - [[$$hs make-hash-table]]
+   - [make-hash-table](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :rehash-threshold
-   - [[$$hs make-hash-table]]
+   - [make-hash-table](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :relative
-   - [[$$hs merge-pathnames]]
+   - [merge-pathnames](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
    - Pathname Components
 - :rename
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :rename-and-delete
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :report
-   - [[$$hs define-condition]]
-   - [[$$hs restart-case]]
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [restart-case](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :report-function
-   - [[$$hs restart-bind]]
+   - [restart-bind](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :required
-   - [[$$hs define-method-combination]]
+   - [define-method-combination](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :right-margin
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs prin1-to-string]]
-   - [[$$hs princ]]
-   - [[$$hs princ-to-string]]
-   - [[$$hs print]]
-   - [[$$hs write]]
-   - [[$$hs write-to-string]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-to-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :section
-   - [[$$hs pprint-tab]]
+   - [pprint-tab](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :section-relative
-   - [[$$hs pprint-tab]]
+   - [pprint-tab](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :shadow
-   - [[$$hs defpackage]]
+   - [defpackage](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :shadowing-import-from
-   - [[$$hs defpackage]]
+   - [defpackage](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :size
-   - [[$$hs defpackage]]
-   - [[$$hs make-hash-table]]
+   - [defpackage](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-hash-table](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :slot-names
-   - [[$$hs make-load-form-saving-slots]]
+   - [make-load-form-saving-slots](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :start
-   - [[$$hs count]]
-   - [[$$hs count-if]]
-   - [[$$hs count-if-not]]
-   - [[$$hs delete]]
-   - [[$$hs delete-duplicates]]
-   - [[$$hs delete-if]]
-   - [[$$hs delete-if-not]]
-   - [[$$hs fill]]
-   - [[$$hs find]]
-   - [[$$hs find-if]]
-   - [[$$hs find-if-not]]
-   - [[$$hs nstring-capitalize]]
-   - [[$$hs nstring-downcase]]
-   - [[$$hs nstring-upcase]]
-   - [[$$hs nsubstitute]]
-   - [[$$hs nsubstitute-if]]
-   - [[$$hs nsubstitute-if-not]]
-   - [[$$hs parse-integer]]
-   - [[$$hs parse-namestring]]
-   - [[$$hs position]]
-   - [[$$hs position-if]]
-   - [[$$hs position-if-not]]
-   - [[$$hs read-from-string]]
-   - [[$$hs read-sequence]]
-   - [[$$hs reduce]]
-   - [[$$hs remove]]
-   - [[$$hs remove-duplicates]]
-   - [[$$hs remove-if]]
-   - [[$$hs remove-if-not]]
-   - [[$$hs string-capitalize]]
-   - [[$$hs string-downcase]]
-   - [[$$hs string-upcase]]
-   - [[$$hs substitute]]
-   - [[$$hs substitute-if]]
-   - [[$$hs substitute-if-not]]
-   - [[$$hs with-input-from-string]]
-   - [[$$hs write-line]]
-   - [[$$hs write-sequence]]
-   - [[$$hs write-string]]
+   - [count](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [fill](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nstring-capitalize](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nstring-downcase](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nstring-upcase](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [parse-integer](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [parse-namestring](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [read-from-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [read-sequence](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [reduce](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-capitalize](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-downcase](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-upcase](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [with-input-from-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-line](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-sequence](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write-string](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :start1
-   - [[$$hs mismatch]]
-   - [[$$hs replace]]
-   - [[$$hs search]]
-   - [[$$hs string-equal]]
-   - [[$$hs string-greaterp]]
-   - [[$$hs string-lessp]]
-   - [[$$hs string-not-equal]]
-   - [[$$hs string-not-greaterp]]
-   - [[$$hs string-not-lessp]]
-   - [[$$hs string/=]]
-   - [[$$hs string<]]
-   - [[$$hs string<=]]
-   - [[$$hs string=]]
-   - [[$$hs string>]]
-   - [[$$hs string>=]]
+   - [mismatch](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [replace](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [search](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-equal](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-lessp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-equal](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-lessp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string/=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string<](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string<=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string>](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string>=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :start2
-   - [[$$hs mismatch]]
-   - [[$$hs replace]]
-   - [[$$hs search]]
-   - [[$$hs string-equal]]
-   - [[$$hs string-greaterp]]
-   - [[$$hs string-lessp]]
-   - [[$$hs string-not-equal]]
-   - [[$$hs string-not-greaterp]]
-   - [[$$hs string-not-lessp]]
-   - [[$$hs string/=]]
-   - [[$$hs string<]]
-   - [[$$hs string<=]]
-   - [[$$hs string=]]
-   - [[$$hs string>]]
-   - [[$$hs string>=]]
+   - [mismatch](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [replace](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [search](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-equal](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-lessp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-equal](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-greaterp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string-not-lessp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string/=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string<](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string<=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string>](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [string>=](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :stream
-   - [[$$hs pprint]]
-   - [[$$hs prin1]]
-   - [[$$hs princ]]
-   - [[$$hs print]]
-   - [[$$hs write]]
+   - [pprint](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [prin1](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [princ](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [write](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :suffix
-   - [[$$hs pprint-logical-block]]
+   - [pprint-logical-block](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :supersede
-   - [[$$hs open]]
+   - [open](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :test
-   - [[$$hs adjoin]]
-   - [[$$hs assoc]]
-   - [[$$hs assoc-if]]
-   - [[$$hs assoc-if-not]]
-   - [[$$hs complement]]
-   - [[$$hs count]]
-   - [[$$hs count-if]]
-   - [[$$hs count-if-not]]
-   - [[$$hs delete]]
-   - [[$$hs delete-duplicates]]
-   - [[$$hs delete-if]]
-   - [[$$hs delete-if-not]]
-   - [[$$hs equalp]]
-   - [[$$hs find]]
-   - [[$$hs find-if]]
-   - [[$$hs find-if-not]]
-   - [[$$hs intersection]]
-   - [[$$hs make-hash-table]]
-   - [[$$hs member]]
-   - [[$$hs member-if]]
-   - [[$$hs member-if-not]]
-   - [[$$hs mismatch]]
-   - [[$$hs nintersection]]
-   - [[$$hs nset-difference]]
-   - [[$$hs nset-exclusive-or]]
-   - [[$$hs nsublis]]
-   - [[$$hs nsubst]]
-   - [[$$hs nsubst-if]]
-   - [[$$hs nsubst-if-not]]
-   - [[$$hs nsubstitute]]
-   - [[$$hs nsubstitute-if]]
-   - [[$$hs nsubstitute-if-not]]
-   - [[$$hs nunion]]
-   - [[$$hs position]]
-   - [[$$hs position-if]]
-   - [[$$hs position-if-not]]
-   - [[$$hs pushnew]]
-   - [[$$hs rassoc]]
-   - [[$$hs rassoc-if]]
-   - [[$$hs rassoc-if-not]]
-   - [[$$hs remove]]
-   - [[$$hs remove-duplicates]]
-   - [[$$hs remove-if]]
-   - [[$$hs remove-if-not]]
-   - [[$$hs restart-case]]
-   - [[$$hs search]]
-   - [[$$hs set-difference]]
-   - [[$$hs set-exclusive-or]]
-   - [[$$hs sublis]]
-   - [[$$hs subsetp]]
-   - [[$$hs subst]]
-   - [[$$hs subst-if]]
-   - [[$$hs subst-if-not]]
-   - [[$$hs substitute]]
-   - [[$$hs substitute-if]]
-   - [[$$hs substitute-if-not]]
-   - [[$$hs tree-equal]]
-   - [[$$hs union]]
+   - [adjoin](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [assoc](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [assoc-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [assoc-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [complement](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [equalp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [intersection](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-hash-table](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [member](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [member-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [member-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [mismatch](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nintersection](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nset-difference](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nset-exclusive-or](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsublis](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubst](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubst-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubst-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nunion](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pushnew](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [rassoc](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [rassoc-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [rassoc-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [restart-case](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [search](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [set-difference](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [set-exclusive-or](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [sublis](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subsetp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subst](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subst-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subst-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [tree-equal](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [union](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :test-function
-   - [[$$hs restart-bind]]
+   - [restart-bind](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :test-not
-   - [[$$hs adjoin]]
-   - [[$$hs assoc]]
-   - [[$$hs assoc-if]]
-   - [[$$hs assoc-if-not]]
-   - [[$$hs complement]]
-   - [[$$hs count]]
-   - [[$$hs count-if]]
-   - [[$$hs count-if-not]]
-   - [[$$hs delete]]
-   - [[$$hs delete-duplicates]]
-   - [[$$hs delete-if]]
-   - [[$$hs delete-if-not]]
-   - [[$$hs find]]
-   - [[$$hs find-if]]
-   - [[$$hs find-if-not]]
-   - [[$$hs intersection]]
-   - [[$$hs member]]
-   - [[$$hs member-if]]
-   - [[$$hs member-if-not]]
-   - [[$$hs mismatch]]
-   - [[$$hs nintersection]]
-   - [[$$hs nset-difference]]
-   - [[$$hs nset-exclusive-or]]
-   - [[$$hs nsublis]]
-   - [[$$hs nsubst]]
-   - [[$$hs nsubst-if]]
-   - [[$$hs nsubst-if-not]]
-   - [[$$hs nsubstitute]]
-   - [[$$hs nsubstitute-if]]
-   - [[$$hs nsubstitute-if-not]]
-   - [[$$hs nunion]]
-   - [[$$hs position]]
-   - [[$$hs position-if]]
-   - [[$$hs position-if-not]]
-   - [[$$hs pushnew]]
-   - [[$$hs rassoc]]
-   - [[$$hs rassoc-if]]
-   - [[$$hs rassoc-if-not]]
-   - [[$$hs remove]]
-   - [[$$hs remove-duplicates]]
-   - [[$$hs remove-if]]
-   - [[$$hs remove-if-not]]
-   - [[$$hs search]]
-   - [[$$hs set-difference]]
-   - [[$$hs set-exclusive-or]]
-   - [[$$hs sublis]]
-   - [[$$hs subsetp]]
-   - [[$$hs subst]]
-   - [[$$hs subst-if]]
-   - [[$$hs subst-if-not]]
-   - [[$$hs substitute]]
-   - [[$$hs substitute-if]]
-   - [[$$hs substitute-if-not]]
-   - [[$$hs tree-equal]]
-   - [[$$hs union]]
+   - [adjoin](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [assoc](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [assoc-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [assoc-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [complement](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [count-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [delete-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [find-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [intersection](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [member](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [member-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [member-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [mismatch](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nintersection](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nset-difference](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nset-exclusive-or](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsublis](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubst](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubst-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubst-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nsubstitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [nunion](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [position-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pushnew](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [rassoc](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [rassoc-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [rassoc-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-duplicates](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [remove-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [search](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [set-difference](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [set-exclusive-or](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [sublis](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subsetp](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subst](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subst-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [subst-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [substitute-if-not](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [tree-equal](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [union](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :type
-   - [[$$hs defclass]]
-   - [[$$hs define-condition]]
-   - [[$$hs defstruct]]
-   - [[$$hs make-pathname]]
-   - [[$$hs print-unreadable-object]]
-   - [[$$hs type-of]]
-   - [[$$hs wild-pathname-p]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [defstruct](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [print-unreadable-object](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [type-of](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [wild-pathname-p](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :unspecific
-   - [[$$hs make-pathname]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
    - Pathname Components
-   - [[$$hs user-homedir-pathname]]
+   - [user-homedir-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :up
    - Pathname Components
 - :upcase
-   - [[$$hs *print-case*]]
-   - [[$$hs readtable-case]]
+   - [*print-case*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [readtable-case](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :use
-   - [[$$hs defpackage]]
-   - [[$$hs make-package]]
+   - [defpackage](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [make-package](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :verbose
-   - [[$$hs *compile-print*]]
-   - [[$$hs *compile-verbose*]]
-   - [[$$hs *load-print*]]
-   - [[$$hs *load-verbose*]]
-   - [[$$hs compile-file]]
-   - [[$$hs ensure-directories-exist]]
-   - [[$$hs load]]
+   - [*compile-print*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [*compile-verbose*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [*load-print*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [*load-verbose*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [compile-file](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [ensure-directories-exist](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [load](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :version
-   - [[$$hs make-pathname]]
-   - [[$$hs wild-pathname-p]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [wild-pathname-p](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :wild
-   - [[$$hs make-pathname]]
-   - [[$$hs merge-pathnames]]
-   - [[$$hs pathname-match-p]]
-   - [[$$hs translate-pathname]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [merge-pathnames](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [pathname-match-p](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [translate-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :wild-inferiors
-   - [[$$hs make-pathname]]
+   - [make-pathname](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
    - Pathname Components
 - :writer
-   - [[$$hs defclass]]
-   - [[$$hs define-condition]]
+   - [defclass](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
+   - [define-condition](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 - :x3j13
-   - [[$$hs *features*]]
+   - [*features*](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)
 

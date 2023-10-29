@@ -9,7 +9,7 @@
 # 処理フェイズの違い
 
 :C:プリプロセッサによる置換処理
-:Common Lisp:基本的にコンパイル前のマクロ展開が利用されるが、[[$$hs eval]]実行時に展開することも可能
+:Common Lisp:基本的にコンパイル前のマクロ展開が利用されるが、[eval](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)実行時に展開することも可能
 
 # 参考文献
 - D-Expressions:  Lisp Power, Dylan Style

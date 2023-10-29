@@ -1,8 +1,8 @@
 <!-- (ctime 1338953889 cuser nil mtime 1338953938 muser nil) -->
-[[$$hs &rest]]引数をとる関数では、可変長の引数を処理するためのルーチンがオーバーヘッドとなり意図したパフォーマンスが得られない場合があります。~%
+[&rest](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)引数をとる関数では、可変長の引数を処理するためのルーチンがオーバーヘッドとなり意図したパフォーマンスが得られない場合があります。~%
 大抵の処理系では、可変長引数の関数は下請けに2引数の関数を持っていますが、
 最適化の際には、可変長の引数を処理するためのルーチンを回避して下請けの固定長引数の関数を直に利用しているかどうか確かめる必要があるでしょう。~%
-確かめる方法には[[$$hs disassemble]]等を利用する、等がありますが、何が効いてくるかは処理系次第になります。
+確かめる方法には[disassemble](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)等を利用する、等がありますが、何が効いてくるかは処理系次第になります。
 
 ```cl
 (defconstant 100_000_000 (expt 10 8))
@@ -12,7 +12,7 @@
 (defvar *big-vector-simple-bit-vector*
   (make-array 100_000_000 :element-type 'bit))
 ```
-そのまま[[$$hs +]]を使った場合
+そのまま[+](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)を使った場合
 
 ```cl
 (reduce #'+ *big-vector-simple-bit-vector*)

@@ -1,7 +1,7 @@
 <!-- (ctime 1329736276 cuser nil mtime 1329736295 muser nil) -->
-Common LispにはEmacs Lispの様なwhileは存在しませんが、[[$$hs loop]]を使うか、必要ならば、簡単なマクロを書くことで実現できます。~%
+Common LispにはEmacs Lispの様なwhileは存在しませんが、[loop](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)を使うか、必要ならば、簡単なマクロを書くことで実現できます。~%
 また、ユーティリティ系のライブラリにも良く含まれています。
-*** [[$$hs loop]]マクロで
+*** [loop](http://www.lispworks.com/reference/HyperSpec/Body/03_da.htm)マクロで
 
 ```cl
 (loop :while (not (zerop (random 10)))
